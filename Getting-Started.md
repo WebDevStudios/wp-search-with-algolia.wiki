@@ -21,7 +21,11 @@ From that screen you will need to copy/paste the following keys from the Algolia
 - Search-Only API Key
 - Admin API Key
 
-<div class="alert alert-info">Copy/pasting these keys manually is very error prone, fortunately there is a convenient little copy button at the right side of each key that will make this easy.</div>
+---
+
+**Copy/pasting these keys manually is very error prone. There is a copy button at the right side of each key that will make this easier.**
+
+---
 
 Once you have filled in the 3 required keys, click on the `Save Changes` button at the bottom of the form.
 
@@ -41,10 +45,13 @@ Before you can search anything with Algolia, you need to synchronize your data. 
 
 [Screenshot of the autocomplete configuration page here]
 
-<div class="alert alert-warning">Please note: If you have installed other third party plugins, you might have more entries than in the above screenshot.</div>
+---
+
+**Please note: If you have installed other third party plugins, you might have more entries than in the above screenshot.**
+
+---
 
 The WP Search with Algolia plugin uses WordPress core features such as **Custom Post Types**, **Custom Taxonomies** and **Users** to find potential content types to index. Any plugin creating new *Post Types* or *Taxonomies* will also be listed here as eligible for synchronization with Algolia.
-
 
 | Setting name        | Description                                                          |
 |:--------------------|:-------------------------------------------------------------------- |
@@ -76,17 +83,28 @@ Once you click on the **Search Page** entry under the **Algolia Search** menu, y
 
 With this option, WordPress search will be powered by Algolia behind the scenes.
 
-<div class="alert alert-info">This option does not support filtering and displaying instant search results, but has the advantage of being able to play nicely with any theme.</div>
+---
+
+**This option does not support filtering and displaying instant search results, but has the advantage of being able to play nicely with any theme.**
+
+---
 
 ### Use Algolia with Instantsearch.js
 
 With this option, WordPress search will be powered by the [instantsearch.js](https://community.algolia.com/instantsearch.js/) library. It replaces your search results page with an instant search experience.
 
-<div class="alert alert-warning">Please note that the plugin is shipped with some sensible default styling rules but it could require some CSS adjustments to provide an optimal search experience.</div>
+---
+
+**Please note that the plugin is shipped with some sensible default styling rules but it could require some CSS adjustments to provide an optimal search experience.**
+
+---
 
 ## From Here On Out
 
 If you would like to learn more about Algolia and how you can benefit from it, go to Algolia's getting started page at https://www.algolia.com/doc/guides/getting-started/what-is-algolia/
 
-<div class="alert alert-warning">Struggling with something? Check out the [Q&A section](frequently-asked-questions.html).</div>
+---
 
+**Struggling with something? Check out the [Q&A section](frequently-asked-questions.html).**
+
+---
