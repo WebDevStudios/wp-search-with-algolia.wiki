@@ -5,4 +5,4 @@
 [Customize Search](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Search)
 
 ### Indexing
-[Schemas](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Schemas)
+> [Schemas](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Schemas)
