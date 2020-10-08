@@ -1,6 +1,6 @@
-# Algolia Search plugin for WordPress Installation
+# WP Search with Algolia plugin Installation
 
-Algolia Search for WordPress system requirements and plugin installation.
+WP Search with Algolia system requirements and plugin installation.
 
 ## About pricing
 
@@ -20,10 +20,11 @@ The WP Search with Algolia plugin for WordPress has a few system requirements to
 
 You will need to make sure your server meets the following requirements:
 
-- WordPress 4.4+
-- PHP 5.6 or greater
+- WordPress 5.0+
+- PHP 7.2 or greater
 - MySQL 5.6 or greater
 - cURL PHP extension
+- JSON PHP extension
 - mbstring PHP extension
 - OpenSSL greater than 1.0.1
 
@@ -33,7 +34,7 @@ It is possible that the plugin might work on lower versions of the listed requir
 
 ## Plugin Installation
 
-**If you have the Search by Algolia – Instant & Relevant results plugin installed, please deactivate it first.**
+**If you have the _Search by Algolia – Instant & Relevant results_ plugin installed, please deactivate it first.**
 
 From your WordPress dashboard:
 
