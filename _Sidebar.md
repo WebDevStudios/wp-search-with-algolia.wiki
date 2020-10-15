@@ -14,4 +14,5 @@
 [Migration Guide](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Migration-Guide)
 
 ### Code References
-> [Extend & Customize](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Extend-&-Customize)
+> [Extend & Customize](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Extend-&-Customize)<br>
+[Constants](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Constants)
