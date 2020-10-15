@@ -6,3 +6,4 @@
 
 ### Indexing
 > [Schemas](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Schemas)
+[Settings](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Settings)
