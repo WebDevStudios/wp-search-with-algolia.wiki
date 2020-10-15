@@ -10,4 +10,5 @@
 [Automated Sync](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Automated-Sync)<br>
 [Synonyms](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Synonyms)<br>
 [Custom Attributes](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Custom-Attributes)<br>
-[Index Replicas](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Index-Replicas)
+[Index Replicas](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Index-Replicas)<br>
+[Migration Guide](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Migration-Guide)
