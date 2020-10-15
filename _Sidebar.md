@@ -6,4 +6,5 @@
 
 ### Indexing
 > [Schemas](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Schemas)<br>
-[Settings](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Settings)
+[Settings](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Settings)<br>
+[Automatic Sync](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Automated-Sync)
