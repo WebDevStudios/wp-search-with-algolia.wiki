@@ -8,3 +8,4 @@
 > [Schemas](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Schemas)<br>
 [Settings](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Settings)<br>
 [Automated Sync](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Automated-Sync)
+[Synonyms](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Synonyms)
