@@ -12,3 +12,6 @@
 [Custom Attributes](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Custom-Attributes)<br>
 [Index Replicas](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Index-Replicas)<br>
 [Migration Guide](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Migration-Guide)
+
+### Code References
+> [Extend & Customize](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Extend-&-Customize)
