@@ -15,4 +15,5 @@
 
 ### Code References
 > [Extend & Customize](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Extend-&-Customize)<br>
-[Constants](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Constants)
+[Constants](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Constants)<br>
+[Filters](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Filters)
