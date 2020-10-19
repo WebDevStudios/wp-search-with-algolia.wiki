@@ -1,5 +1,3 @@
-# Index Replicas
-
 Create indices with the same content but with a different ranking formula.
 
 ## Introduction
