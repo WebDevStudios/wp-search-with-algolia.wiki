@@ -1,5 +1,3 @@
-# Indices Settings
-
 Understand the indices default settings and how to customize the ranking.
 
 ## Introduction
