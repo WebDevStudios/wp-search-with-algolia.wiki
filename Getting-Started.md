@@ -103,6 +103,6 @@ If you would like to learn more about Algolia and how you can benefit from it, g
 
 ---
 
-**Struggling with something? Check out the [Q&A section](frequently-asked-questions.html).**
+**Struggling with something? Check out the [Q&A section](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Frequently-Asked-Questions).**
 
 ---
