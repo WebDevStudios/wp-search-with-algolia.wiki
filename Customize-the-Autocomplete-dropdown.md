@@ -1,5 +1,3 @@
-# Customize the Autocomplete dropdown
-
 Customize your drop-down menu that appears underneath every search bar of your WordPress website.
 
 ---
