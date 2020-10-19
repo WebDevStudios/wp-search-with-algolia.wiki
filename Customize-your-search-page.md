@@ -1,5 +1,3 @@
-# Customize your search page
-
 Learn how to customize the WordPress search page.
 
 ---
