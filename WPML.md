@@ -1,5 +1,3 @@
-# WPML integration with Algolia Search
-
 Integrate Algolia Search for WordPress with WPML.
 
 ## Introduction
