@@ -18,3 +18,21 @@
 [Constants](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Constants)<br>
 [Filter Hooks](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Filter-Hooks)<br>
 [Action Hooks](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Action-Hooks)
+
+### Integrations
+> [Advanced Custom Fields](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Advanced-Custom-Fields)<br>
+[Polylang](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Polylang)<br>
+[WPML](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/WPML)<br>
+[WP-CLI](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/WP-CLI)
+
+### Theme Development
+> [Customize Templates](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Templates)
+
+###Debugging
+> [Logs](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Logs)
+
+### Other
+> [Internationlization](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Internationalization)<br>
+[Additional Resources](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Additional-Resources)<br>
+[Contribute](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Contribute)<br>
+[FAQ](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/FAQ)
