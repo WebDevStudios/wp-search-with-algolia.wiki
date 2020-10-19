@@ -1,5 +1,3 @@
-# List of available constants
-
 Constants that can be added to your wp-config.php
 
 ## Introduction
