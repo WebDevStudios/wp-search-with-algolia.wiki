@@ -1,5 +1,3 @@
-# Synonyms
-
 How to leverage the Algolia synonyms feature.
 
 ## Introduction
