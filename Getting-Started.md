@@ -1,5 +1,3 @@
-# Getting Started
-
 A guide to setting up the WP Search with Algolia plugin for WordPress.
 
 ## Algolia Credentials
