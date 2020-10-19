@@ -1,5 +1,3 @@
-# WP Search with Algolia plugin Installation
-
 WP Search with Algolia system requirements and plugin installation.
 
 ## About pricing
