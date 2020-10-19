@@ -1,5 +1,3 @@
-# Advanced Custom Fields integration with Algolia Search
-
 Integrate Algolia Search for WordPress with Advanced Custom Fields.
 
 ## Introduction
