@@ -1,5 +1,3 @@
-# The basics for extending WP Search with Algolia
-
 Discover the best way to extend the plugin to customize the behavior.
 
 ## How To Extend
