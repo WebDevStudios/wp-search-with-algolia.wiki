@@ -1,5 +1,3 @@
-# WP-CLI
-
 WP-CLI Algolia commands.
 
 ## Introduction
