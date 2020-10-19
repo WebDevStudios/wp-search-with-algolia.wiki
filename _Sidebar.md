@@ -1,5 +1,5 @@
 ### Getting Started
-> [Installation](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Installation)<br>
+> [Installation](WP-Search-with-Algolia-plugin-Installation)<br>
 [Getting Started](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Getting-Started)<br>
 [Customize Autocomplete](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Autocomplete)<br>
 [Customize Search](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Search)
