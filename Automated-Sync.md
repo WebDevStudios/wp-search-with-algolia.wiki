@@ -1,5 +1,3 @@
-# Automated Synchronization
-
 Understand the indexing flow and the generated operations.
 
 ## Introduction
