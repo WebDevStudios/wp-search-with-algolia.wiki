@@ -1,5 +1,3 @@
-# Actions Reference
-
 The available actions and how to use them.
 
 ## Introduction
