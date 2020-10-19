@@ -28,7 +28,7 @@
 ### Theme Development
 > [Customize Templates](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Templates)
 
-###Debugging
+### Debugging
 > [Logs](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Logs)
 
 ### Other
