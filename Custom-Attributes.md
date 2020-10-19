@@ -1,5 +1,3 @@
-# Custom attributes
-
 Discover how to push your custom attributes and adapt your Algolia ranking settings.
 
 ## Introduction
