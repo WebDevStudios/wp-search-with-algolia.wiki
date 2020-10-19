@@ -1,5 +1,3 @@
-# Index Schema
-
 Understand how we format the data pushed to Algolia.
 
 ## Introduction
