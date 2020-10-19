@@ -1,5 +1,3 @@
-# Migration Best Practices
-
 How to promote the plugin from dev to staging and from staging to production.
 
 ## Introduction
