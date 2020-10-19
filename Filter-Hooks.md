@@ -1,5 +1,3 @@
-# Filters Reference
-
 The available filters and how to use them to customize the behavior.
 
 ## Introduction
