@@ -1,5 +1,3 @@
-# Polylang integration with Algolia Search
-
 Integrate Algolia Search for WordPress with Polylang.
 
 ## Introduction
