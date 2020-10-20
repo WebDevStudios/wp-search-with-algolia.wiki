@@ -1,5 +1,3 @@
-# Additional Resources
-
 If you would like to understand Algolia further, Algolia recommends the following resources:
 
 ## Resources
