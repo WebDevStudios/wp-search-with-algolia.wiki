@@ -11,7 +11,7 @@ To do so, you can add template files to your theme as explained in:
 
 ---
 
-**If you are not the author of the theme you are using, we recommend you create a [child theme](https://codex.wordpress.org/Child_Themes) so that you don't loose your changes after updating the theme.**
+**If you are not the author of the theme you are using, we recommend you create a [child theme](https://developer.wordpress.org/themes/advanced-topics/child-themes/) so that you don't loose your changes after updating the theme.**
 
 ---
 
