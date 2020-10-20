@@ -94,7 +94,7 @@ Now, every time a record is prepared to be sent to Algolia, the `visits_count` a
 
 Now you want to tell Algolia to take into account the `visits_count` attribute for the relevancy calculation.
 
-This can be done with the `algolia_posts_index_settings` filter. If you are not familiar with overriding the settings, please read the [Indices Settings documentation](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Settings).
+This can be done with the `algolia_posts_index_settings` filter. If you are not familiar with overriding the settings, please read the [Indices Settings documentation](Index-Settings).
 
 The default custom ranking is configured as follow:
 ```php
