@@ -88,7 +88,7 @@ Now your results on the dedicated search page should be properly filtered.
 
 For the autocomplete dropdown, you need to make a similar change.
 
-First [copy the autocomplete.php file to your own theme](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Autocomplete), 
+First [copy the autocomplete.php file to your own theme](Customize-the-Autocomplete-dropdown), 
 and then do the following change to your file:
 
 ```js
