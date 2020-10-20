@@ -1,7 +1,4 @@
-# Customize templates from your theme
-
-Ship custom templates for Algolia Search with your theme.
-layout: page.html
+Add custom templates for WP Search with Algolia into your theme.
 
 ## Introduction
 
