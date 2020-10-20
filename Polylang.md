@@ -61,7 +61,7 @@ In the previous section you should have put in place all the logic required for 
 
 Now what you need to do is tell InstantSearch.js and Autocomplete.js to "facet" on the "locale" attribute of your post records.
 
-To do so you first need to [copy the instantsearch.php template file in your own theme](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Search) in order to customize it without changing the plugin's files.
+To do so you first need to [copy the instantsearch.php template file in your own theme](Customize-your-search-page) in order to customize it without changing the plugin's files.
 
 Once that is done, you need to filter on the `locale` facet. Add the `filters` line to your instantsearch initialization:
 
