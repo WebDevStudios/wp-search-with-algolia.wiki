@@ -2,7 +2,7 @@ WP Search with Algolia system requirements and plugin installation.
 
 ## About pricing
 
-This plugin relies on the <a href="https://www.algolia.com/" target="_blank">Algolia service</a>, which requires you to create an account at https://www.algolia.com/users/sign_up.
+This plugin relies on the [Algolia service](https://www.algolia.com/), which requires you to create an account at https://www.algolia.com/users/sign_up.
 
 Algolia offers its Search as a service provider on a incremental payment program, including a free Community Plan which includes 10,000 records & 100,000 operations per month. Beyond that, plans start at $35/month.
 
