@@ -56,6 +56,6 @@ add_filter( 'algolia_posts_page_index_synonyms', 'custom_posts_page_index_synony
 
 ---
 
-Synonyms will be reset by the plugin each time you re-index your content. You should NOT configure your synonyms via the Algolia Dashboard. Instead create a plugin as explained in [the documentation page about extending this plugin](extend-basics.html).
+Synonyms will be reset by the plugin each time you re-index your content. You should NOT configure your synonyms via the Algolia Dashboard. Instead create a plugin as explained in [the documentation page about extending this plugin](Extend-&-Customize).
 
 ---
