@@ -12,7 +12,7 @@ The plugin has been built with extensibility in mind. The plugin provides filter
 
 ## Create your Custom Plugin
 
-Your first step is to create your own plugin. For details on how to do this, please visit the official WordPress documentation at https://developer.wordpress.org/plugins/the-basics/.
+Your first step is to create your own plugin. For details on how to do this, please visit the official WordPress documentation at https://developer.wordpress.org/plugins/plugin-basics/.
 
 To begin, create a file called `my-blog.php`:
 
