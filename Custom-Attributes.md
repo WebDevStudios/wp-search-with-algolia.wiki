@@ -2,7 +2,7 @@ Discover how to push your custom attributes and adapt your Algolia ranking setti
 
 ## Introduction
 
-By default, the plugin indexes some attributes for each content type. The complete list can be found [in the Index Schema documentation](index-schema.html).
+By default, the plugin indexes some attributes for each content type. The complete list can be found [in the Index Schema documentation](Index-Schema).
 
 Sometimes you may want to push additional attributes.
 
