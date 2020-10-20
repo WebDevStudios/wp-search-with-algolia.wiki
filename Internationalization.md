@@ -1,6 +1,4 @@
-# Internationalization
-
-How the plugin handles different languages.
+How WP Search with Algolia handles different languages.
 
 ## Introduction
 
