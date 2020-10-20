@@ -1,5 +1,3 @@
-# Contribute
-
 Are you a user, developer, designer or translator? The Algolia community needs you!
 
 ## Feature Request & Bug Report
