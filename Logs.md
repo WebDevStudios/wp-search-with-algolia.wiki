@@ -1,5 +1,3 @@
-# Logs
-
 Track what is going on with the built in logs.
 
 ## Communicating Logs
