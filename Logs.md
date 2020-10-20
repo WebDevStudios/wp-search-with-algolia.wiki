@@ -43,6 +43,6 @@ When you are unable to debug your issues with the provided logs, it probably mea
 
 ---
 
-**If none of that helped, please head to the [frequently asked questions](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/FAQ) to get help.**
+**If none of that helped, please head to the [frequently asked questions](Frequently-Asked-Questions) to get help.**
 
 ---
