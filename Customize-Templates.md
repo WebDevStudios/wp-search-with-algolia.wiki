@@ -6,8 +6,8 @@ The WP Search with Algolia plugin provides users with a default look & feel for 
 
 To do so, you can add template files to your theme as explained in:
 
-* [The customization of the autocomplete dropdown](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Autocomplete)
-* [The customization of the instant search page](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Search)
+* [The customization of the autocomplete dropdown](Customize-the-Autocomplete-dropdown)
+* [The customization of the instant search page](Customize-your-search-page)
 
 ---
 
