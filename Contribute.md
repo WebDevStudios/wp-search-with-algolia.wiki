@@ -20,6 +20,6 @@ Send us a Pull Request.
 
 Are you a WordPress agency and would like to make your theme compliant with our plugin?
 
-First of all, by default our plugin will work out of the box with any theme. [Read this](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/FAQ#will-this-plugin-be-compatible-with-my-wordpress-theme-) for further explanation.
+First of all, by default our plugin will work out of the box with any theme. [Read this](Frequently-Asked-Questions#will-this-plugin-be-compatible-with-my-wordpress-theme-) for further explanation.
 
-If you would like to offer a customized search experience that fits your theme guidelines, please see how to [customize templates](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Templates).
+If you would like to offer a customized search experience that fits your theme guidelines, please see how to [customize templates](Customize-Templates).
