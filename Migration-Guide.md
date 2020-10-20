@@ -55,8 +55,8 @@ You can disable the `autocomplete dropdown` and the `instant search results page
 
 This is the default behavior if you use the template overriding strategy defined here:
 
-* [Customize Autocomplete](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Autocomplete)
-* [Customize Search](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Search)
+* [Customize Autocomplete](Customize-the-Autocomplete-dropdown)
+* [Customize Search](Customize-your-search-page)
 
 ---
 
