@@ -1,38 +1,38 @@
 ### Getting Started
 > [Installation](WP-Search-with-Algolia-plugin-Installation)<br>
-[Getting Started](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Getting-Started)<br>
-[Customize Autocomplete](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Autocomplete)<br>
-[Customize Search](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Search)
+[Getting Started](Getting-Started)<br>
+[Customize Autocomplete](Customize-the-Autocomplete-dropdown)<br>
+[Customize Search](Customize-your-search-page)
 
 ### Indexing
-> [Schemas](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Schemas)<br>
-[Settings](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Settings)<br>
-[Automated Sync](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Automated-Sync)<br>
-[Synonyms](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Synonyms)<br>
-[Custom Attributes](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Custom-Attributes)<br>
-[Index Replicas](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Index-Replicas)<br>
-[Migration Guide](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Migration-Guide)
+> [Schemas](Index-Schemas)<br>
+[Settings](Index-Settings)<br>
+[Automated Sync](Automated-Sync)<br>
+[Synonyms](Synonyms)<br>
+[Custom Attributes](Custom-Attributes)<br>
+[Index Replicas](Index-Replicas)<br>
+[Migration Guide](Migration-Guide)
 
 ### Code References
-> [Extend & Customize](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Extend-&-Customize)<br>
-[Constants](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Constants)<br>
-[Filter Hooks](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Filter-Hooks)<br>
-[Action Hooks](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Action-Hooks)
+> [Extend & Customize](Extend-&-Customize)<br>
+[Constants](Constants)<br>
+[Filter Hooks](Filter-Hooks)<br>
+[Action Hooks](Action-Hooks)
 
 ### Integrations
-> [Advanced Custom Fields](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Advanced-Custom-Fields)<br>
-[Polylang](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Polylang)<br>
-[WPML](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/WPML)<br>
-[WP-CLI](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/WP-CLI)
+> [Advanced Custom Fields](Advanced-Custom-Fields)<br>
+[Polylang](Polylang)<br>
+[WPML](WPML)<br>
+[WP-CLI](WP-CLI)
 
 ### Theme Development
-> [Customize Templates](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Templates)
+> [Customize Templates](Customize-Templates)
 
 ### Debugging
-> [Logs](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Logs)
+> [Logs](Logs)
 
 ### Other
-> [Internationlization](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Internationalization)<br>
-[Additional Resources](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Additional-Resources)<br>
-[Contribute](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Contribute)<br>
-[FAQ](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/FAQ)
+> [Internationlization](Internationalization)<br>
+[Additional Resources](Additional-Resources)<br>
+[Contribute](Contribute)<br>
+[FAQ](Frequently-Asked-Questions)
