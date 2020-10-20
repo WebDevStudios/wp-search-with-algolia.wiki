@@ -6,7 +6,7 @@ The source code of the plugin is available on github here: https://github.com/We
 
 Feel free to open an issue for any Feature Request or Bug Report.
 
-Ensure you have read the [FAQ](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/FAQ) before posting.
+Ensure you have read the [FAQ](Frequently-Asked-Questions) before posting.
 
 ## Missing Translations
 
