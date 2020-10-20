@@ -18,7 +18,7 @@ You will need to re-index the indices to see the change.
 
 ### Can I customize the Autocomplete dropdown look & feel?
 
-Yes. You can find some detailed explanations on [this page](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Autocomplete).
+Yes. You can find some detailed explanations on [this page](Customize-the-Autocomplete-dropdown).
 
 ### I have created a custom API key, but it is not accepted as a Search-Only API key in the plugin settings.
 
