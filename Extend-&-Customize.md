@@ -30,3 +30,6 @@ You can now hook into the WP Search with Algolia plugin.
 ## Extend from a theme
 
 Every theme contains a `functions.php` file where you can also extend the WP Search with Algolia plugin.
+If you choose to use your theme files to extend the plugin, please consider creating a child theme so that you can update your theme without losing your changes.
+
+You can read more about [Child Themes in the WordPress documentation](https://developer.wordpress.org/themes/advanced-topics/child-themes/).
