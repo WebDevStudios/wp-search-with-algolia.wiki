@@ -108,4 +108,4 @@ add_filter('algolia_post_images_sizes', function($sizes) {
 
 ### My issue is not listed here, what to do?
 
-If your problem is covered here, please submit an issue with the error details here: https://github.com/WebDevStudios/wp-search-with-algolia/issues
+If your issue is not covered here, please submit an issue with the error details here: https://github.com/WebDevStudios/wp-search-with-algolia/issues
