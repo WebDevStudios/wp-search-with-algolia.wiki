@@ -4,7 +4,7 @@ WP-CLI Algolia commands.
 
 WP-CLI is an extensible third party [Command Line tool for WordPress](http://wp-cli.org/).
 
-This plugin shippw with commands that can be triggered via the tool.
+This plugin ships with WP-CLI commands.
 
 ## Installation
 
@@ -25,9 +25,10 @@ If the `--all` parameter is passed, all enabled indices will be re-indexed.
 If the `--clear` parameter is passed, all existing records will be cleared prior to pushing new records. Also works in combination with the `--all` parameter.
 
 ```bash
+# Reindex content for the `posts_post` index...
 wp algolia reindex posts_post
-# or
+# Reindex content for all indices...
 wp algolia reindex --all
-# or
+# Reindex content for all indices but clear existing records first...
 wp algolia reindex --clear --all
 ```
