@@ -138,7 +138,7 @@ Check the checkboxes next to the indices you wish to use with Autocomplete and c
 
 Green validation messages should confirm that the selected indices are about to be synchronized with Algolia.
 
-[Screenshot of sync validation messages]
+[[/images/Getting-Started-autocomplete-reindex.png|Screenshot of the Autocomplete settings "Index" notice]]
 
 Click on the `Index now` button to send your content to Algolia. After that, everything will be kept in sync automatically.
 
