@@ -4,13 +4,12 @@ WP Search with Algolia system requirements and plugin installation.
 
 This plugin relies on the [Algolia service](https://www.algolia.com/), which requires you to create an account at https://www.algolia.com/users/sign_up.
 
-Algolia offers its Search as a service provider on a incremental payment program, including a free Community Plan which includes 10,000 records & 100,000 operations per month. Beyond that, plans start at $35/month.
+Algolia offers its Search as a Service with usage based pricing, including a Free Plan which includes 10,000 search requests and up to 10,000 records per month. Refer to [Algolia's pricing page](https://www.algolia.com/pricing/) for more details.
 
-<div class="alert alert-warning">
 Note that there isn’t a direct correlation between the number of posts in WordPress and the number of records in Algolia.
 Also note that Algolia only offers support to paying plans.
+
 On average, you can expect to have about 10 times more records in Algolia than you have posts, though this is not a golden rule and you could end up with more records.
-</div>
 
 ## Server requirements
 
@@ -26,9 +25,7 @@ You will need to make sure your server meets the following requirements:
 - mbstring PHP extension
 - OpenSSL greater than 1.0.1
 
-<div class="alert alert-info">
 It is possible that the plugin might work on lower versions of the listed requirements. However, we recommend you use up to date versions for PHP and WordPress as breaking changes may be introduced in the future.
-</div>
 
 ## Plugin Installation
 
