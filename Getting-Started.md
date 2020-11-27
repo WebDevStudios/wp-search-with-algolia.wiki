@@ -105,6 +105,8 @@ To enable the Autocomplete feature, check the `Enable autocomplete` box above th
 
 Here you may configure one or more indices that Autocomplete will use for displaying it's drop down results.
 
+[[/images/Getting-Started-autocomplete.png|Screenshot of the Autocomplete settings page]]
+
 For many users, this may simply be the "All posts" (`searchable_posts`) index that is _**also**_ used by the Search Page feature.
 
 [[/images/Getting-Started-autocomplete-searchable_posts.png|Example screenshot of the Autocomplete drop down when displaying results from the "All posts"/searchable_posts index]]
