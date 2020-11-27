@@ -1,28 +1,28 @@
 ### Getting Started
-> [Installation](WP-Search-with-Algolia-plugin-Installation)<br>
-[Getting Started](Getting-Started)<br>
-[Customize Autocomplete](Customize-the-Autocomplete-dropdown)<br>
-[Customize Search](Customize-your-search-page)
+> [Installation](WP-Search-with-Algolia-plugin-Installation)  
+[Getting Started](Getting-Started)  
+[Customize Search](Customize-your-search-page)  
+[Customize Autocomplete](Customize-the-Autocomplete-dropdown)  
 
 ### Indexing
-> [Schemas](Index-Schemas)<br>
-[Settings](Index-Settings)<br>
-[Automated Sync](Automated-Sync)<br>
-[Synonyms](Synonyms)<br>
-[Custom Attributes](Custom-Attributes)<br>
-[Index Replicas](Index-Replicas)<br>
+> [Schemas](Index-Schemas)  
+[Settings](Index-Settings)  
+[Automated Sync](Automated-Sync)  
+[Synonyms](Synonyms)  
+[Custom Attributes](Custom-Attributes)  
+[Index Replicas](Index-Replicas)  
 [Migration Guide](Migration-Guide)
 
 ### Code References
-> [Extend & Customize](Extend-&-Customize)<br>
-[Constants](Constants)<br>
-[Filter Hooks](Filter-Hooks)<br>
+> [Extend & Customize](Extend-&-Customize)  
+[Constants](Constants)  
+[Filter Hooks](Filter-Hooks)  
 [Action Hooks](Action-Hooks)
 
 ### Integrations
-> [Advanced Custom Fields](Advanced-Custom-Fields)<br>
-[Polylang](Polylang)<br>
-[WPML](WPML)<br>
+> [Advanced Custom Fields](Advanced-Custom-Fields)  
+[Polylang](Polylang)  
+[WPML](WPML)  
 [WP-CLI](WP-CLI)
 
 ### Theme Development
@@ -32,7 +32,7 @@
 > [Logs](Logs)
 
 ### Other
-> [Internationlization](Internationalization)<br>
-[Additional Resources](Additional-Resources)<br>
-[Contribute](Contribute)<br>
+> [Internationlization](Internationalization)  
+[Additional Resources](Additional-Resources)  
+[Contribute](Contribute)  
 [FAQ](Frequently-Asked-Questions)
