@@ -1,8 +1,6 @@
 ### Getting Started
 > [Installation](WP-Search-with-Algolia-plugin-Installation)  
 [Getting Started](Getting-Started)  
-[Customize Search](Customize-your-search-page)  
-[Customize Autocomplete](Customize-the-Autocomplete-dropdown)  
 
 ### Indexing
 > [Schemas](Index-Schemas)  
@@ -27,6 +25,8 @@
 
 ### Theme Development
 > [Customize Templates](Customize-Templates)
+[Customize Search](Customize-your-search-page)  
+[Customize Autocomplete](Customize-the-Autocomplete-dropdown)  
 
 ### Debugging
 > [Logs](Logs)
