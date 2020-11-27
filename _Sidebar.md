@@ -24,7 +24,7 @@
 [WP-CLI](WP-CLI)
 
 ### Theme Development
-> [Customize Templates](Customize-Templates)
+> [Customize Templates](Customize-Templates)  
 [Customize Search](Customize-your-search-page)  
 [Customize Autocomplete](Customize-the-Autocomplete-dropdown)  
 
