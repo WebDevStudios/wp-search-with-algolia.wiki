@@ -28,21 +28,19 @@ In addition, Algolia also requires that the provided search API key has the TTL 
 
 ### Will this plugin be compatible with my WordPress theme?
 
-Yes. Actually this plugin introduces 2 main user oriented features:
-- Native Search: Which overrides the default WordPress search with Algolia,
-- Autocomplete: Which provides the user with an 'as you type' instant search experience.
+_More than likely,_ “Yes”<sup>*</sup>.
 
-In the first case, this plugin hooks into the WordPress native search feature. As a result, this will not impact your template because we only act on the backend side of things.
+For themes that implement standard WordPress search functionality, there should be no issues with either the `Use Algolia in the backend` or the `Use Algolia with Instantsearch.js` search page options.
 
-In the second case, the plugin provides a dropdown menu that will be displayed underneath your search bar as you type. Default css rules are provided so that the look and feel is consistent across different themes.
+<sup>*</sup>Be aware that some themes and plugins modify WP_Query and/or implement their own custom search behavior that may not be compatible, and can potentially cause conflicts with the `Use Algolia in the backend` option for the search page. If that appears to affect you, try the `Use Algolia with Instantsearch.js` option to see if that resolves your issue.
 
 ### My data is out of sync with Algolia
 
-Sometimes your WordPress content gets out of sync with Algolia. For example, if you are changing your permalink templates, all of your URLs will change and Algolia will not know about it. Content can also get out of sync when you use filters to change settings or attributes to push to Algolia. In either case you can simply re-index your content.
+Sometimes your WordPress content gets out of sync with Algolia. For example, if you are changing your permalink templates, all of your URLs will change and Algolia will not know about it. Content can also get out of sync when you use filters to change settings or attributes to push to Algolia. Direct changes to the database that do not use standard WordPress methods for changing content can get out of sync. In any case you can simply re-index your content.
 
 ### Can I use one Algolia account for multiple WordPress sites?
 
-Definitely! In the same fashion that WordPress lets you prefix all database tables, Algolia allows you to prefix each index. This can be configured on the `Indexing` section of the plugin.
+Definitely! In the same fashion that WordPress lets you prefix all database tables, Algolia allows you to prefix each index. This can be configured on the Algolia Search -> Settings page of the plugin.
 
 ### Why doesn't my autocomplete dropdown show up?
 
