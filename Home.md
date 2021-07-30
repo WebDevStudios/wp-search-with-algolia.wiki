@@ -1,6 +1,13 @@
 # WP Search with Algolia
 
-WP Search with Algolia is a drop in replacement for WordPress search. It also provides an optional "as you type" auto-complete experience.
+WP Search with Algolia (WPSWA) is a drop in replacement for WordPress search. It also provides an optional "as you type" auto-complete experience.
+
+## Articles about WPSWA
+
+* [WP Search with Algolia Tips and Tricks](https://webdevstudios.com/2021/02/09/wp-search-with-algolia/)
+* [Create an Advanced Search Box in WordPress](https://metabox.io/create-advanced-search-box-wordpress/)
+* [How do you set up the improved internal site search with Algolia in Yoast SEO Premium?](https://yoast.com/help/how-do-you-set-up-the-improved-site-search-algolia-ranking/)
+* [Algolia: Search Faster](https://halfelf.org/2020/algolia-search-faster/)
 
 ## WPSWA version 2.0.0 Upgrade Notice
 
