@@ -99,6 +99,7 @@ Yes. If the thumbnail size you are willing to display is medium, you can do:
 The plugin does not push all thumbnail sizes by default to avoid huge record payloads. You now need to use a filter hook that allows you to specify the thumbnail sizes you want to push. i.e.
 
 ```php
+<?php
 add_filter('algolia_post_images_sizes', function($sizes) {
     $sizes[] = 'medium';
 
