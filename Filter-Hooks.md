@@ -6,7 +6,7 @@ Filters are a way to alter data during the lifecycle of a request.
 
 ## Filter Example
 
-The plugin has a blacklist mechanism to not display certain post types in the admin UI.
+The plugin has an exclude mechanism to not display certain post types in the admin UI.
 
 By default, the following post types are disabled:
 - nav_menu_item
@@ -25,13 +25,13 @@ For example, if you have a plugin that is introducing a custom content type, but
 ```php
 <?php
 
-function mb_blacklist_custom_post_type( array $blacklist ) {
-    $blacklist[] = 'custom_post_type';
+function mb_exclude_custom_post_type( array $exclude ) {
+    $exclude[] = 'custom_post_type';
 
-    return $blacklist;
+    return $exclude;
 }
 
-add_filter( 'algolia_post_types_blacklist', 'mb_blacklist_custom_post_type' );
+add_filter( 'algolia_excluded_post_types', 'mb_exclude_custom_post_type' );
 ```
 
 Your custom_post_type will no longer appear for indexing in the indexing screen. This will also disable tasks being generated for that content type.
@@ -44,8 +44,8 @@ Here is the list of all available Filters.
 |----------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
 | algolia_autocomplete_config                              | $config                                                                                                     |
 | algolia_autocomplete_input_selector                      | string $input_selector, defaults to "input[name='s']:not('.no-autocomplete')"                               |
-| algolia_post_types_blacklist                             | array $blacklist, defaults to array( 'nav_menu_item', revision' )                                           |
-| algolia_taxonomies_blacklist                             | array $blacklist, defaults to array( 'nav_menu', link_category', 'post_format' )                            |
+| algolia_excluded_post_types                             | array $exclude, defaults to array( 'nav_menu_item', revision' )                                           |
+| algolia_excluded_taxonomies                             | array $exclude, defaults to array( 'nav_menu', link_category', 'post_format' )                            |
 | algolia_should_index_searchable_post                     | bool $should_index, WP_Post $post                                                                           |
 | algolia_searchable\_post\_{$post_type}_shared_attributes | array $shared_attributes, WP_Post $post                                                                     |
 | algolia_searchable_posts_index_settings                  | array $settings                                                                                             |
