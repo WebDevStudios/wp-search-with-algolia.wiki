@@ -53,7 +53,7 @@ Yes, however it depends on your servers capacities and the number of plugins you
 
 Here is a way to increase the number of items indexed on each PHP indexing process:
 
-```
+```php
 <?php
 
 add_filter( 'algolia_indexing_batch_size', function() {
@@ -67,7 +67,7 @@ If indexing doesn't work after the change, it probably means you pushed the numb
 
 Yes. You can do so by using the `algolia_user_record` filter:
 
-```
+```php
 <?php
 
 /**
