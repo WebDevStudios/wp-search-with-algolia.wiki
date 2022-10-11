@@ -18,7 +18,7 @@ This plugin automatically configures each index with some default settings. You 
 
 Before telling you about the default settings per content type and how to customize them, let's go through an overview of a few parameters.
 
-**attributesToIndex**:
+**searchableAttributes**:
 Refers to the attributes that the search will be based on. By default, this will list all of the text attributes that the user would like to search. Unless the attribute name is inside of an `unordered()` function call, word match position matters. This means that if a word is found earlier in the indexed attribute, it will be considered a better match.
 
 **customRanking**
@@ -42,7 +42,7 @@ To further optimize the search relevancy for your needs, please see Algolia's re
 ```php
 <?php
 $settings = array(
-    'attributesToIndex' => array(
+    'searchableAttributes' => array(
         'unordered(post_title)',
         'unordered(content)',
     ),
@@ -72,7 +72,7 @@ $settings = array(
 ```php
 <?php
 $settings = array(
-    'attributesToIndex' => array(
+    'searchableAttributes' => array(
         'unordered(post_title)',
         'unordered(content)',
     ),
@@ -101,7 +101,7 @@ $settings = array(
 ```php
 <?php
 $settings = array(
-    'attributesToIndex' => array(
+    'searchableAttributes' => array(
         'unordered(name)',
         'unordered(description)',
     ),
@@ -117,7 +117,7 @@ $settings = array(
 ```php
 <?php
 $settings = array(
-    'attributesToIndex' => array(
+    'searchableAttributes' => array(
         'unordered(display_name)',
     ),
     'customRanking' => array(

@@ -72,8 +72,8 @@ function my_posts_index_settings( array $settings ) {
 
     // Make Algolia search the 'bio' field when searching for results.
     // Using ordered instead of unordered will make words matching in the beginning of the attribute score higher.
-    // @see https://www.algolia.com/doc/api-client/ruby/parameters#attributestoindex
-    $settings['attributesToIndex'][] = 'unordered(bio)';
+    // @see https://www.algolia.com/doc/api-reference/api-parameters/searchableAttributes/
+    $settings['searchableAttributes'][] = 'unordered(bio)';
 
     // Make Algolia return a pre-computed snippet of 50 chars as part of the result set.
     // @see https://www.algolia.com/doc/api-client/ruby/parameters#attributestohighlight
