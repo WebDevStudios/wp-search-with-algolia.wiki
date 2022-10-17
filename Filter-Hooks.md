@@ -40,56 +40,72 @@ Your custom_post_type will no longer appear for indexing in the indexing screen.
 
 Here is the list of all available Filters.
 
-| Filter Name                                              | Params                                                                                                      |
-|----------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|
-| algolia_autocomplete_config                              | $config                                                                                                     |
-| algolia_autocomplete_input_selector                      | string $input_selector, defaults to "input[name='s']:not('.no-autocomplete')"                               |
-| algolia_excluded_post_types                             | array $exclude, defaults to array( 'nav_menu_item', revision' )                                           |
-| algolia_excluded_taxonomies                             | array $exclude, defaults to array( 'nav_menu', link_category', 'post_format' )                            |
-| algolia_should_index_searchable_post                     | bool $should_index, WP_Post $post                                                                           |
-| algolia_searchable\_post\_{$post_type}_shared_attributes | array $shared_attributes, WP_Post $post                                                                     |
-| algolia_searchable_posts_index_settings                  | array $settings                                                                                             |
-| algolia_searchable_post_shared_attributes                | array $shared_attributes, WP_Post $post                                                                     |
-| algolia_searchable_post_content                          | string $content                                                                                             |
-| algolia_searchable_posts_index_synonyms                  | array $synonyms                                                                                             |
-| algolia_should_force_settings_update                     | bool $should_force_update (default: false), string $index_id                                                |
-| algolia_should_index_post                                | bool $should_index, WP_Post $post                                                                           |
-| algolia_post_shared_attributes                           | array $shared_attributes, WP_Post $post                                                                     |
-| algolia\_post\_{$post_type}_shared_attributes            | array $shared_attributes, WP_Post $post                                                                     |
-| algolia_post_content                                     | string $content                                                                                             |
-| algolia_post_records                                     | array $records, WP_Post $post                                                                               |
-| algolia\_post\_{$post_type}_records                      | array $records, WP_Post                                                                                     |
-| algolia_posts_index_settings                             | array $settings, string $post_type                                                                          |
-| algolia\_posts\_{$post_type}_index_settings              | array $settings                                                                                             |
-| algolia_posts_index_synonyms                             | array $synonyms, string $post_type                                                                          |
-| algolia\_posts\_{$post_type}_index_synonyms              | array $synonyms                                                                                             |
-| algolia_should_index_term                                | bool $should_index, WP_Term/object $term                                                                    |
-| algolia_term_record                                      | array $record, WP_Term/object$term                                                                          |
-| algolia\_term\_{$taxonomy}_record                        | array $record, WP_Term/object $term                                                                         |
-| algolia_terms_index_settings                             | array $settings                                                                                             |
-| algolia\_terms\_{$taxonomy}_index_settings               | array $settings                                                                                             |
-| algolia_terms_index_synonyms                             | array $synonyms, string $taxonomy                                                                           |
-| algolia\_terms\_{$taxonomy}_index_synonyms               | array $synonyms                                                                                             |
-| algolia_should_index_user                                | bool $should_index, WP_User $user                                                                           |
-| algolia_user_record                                      | array $record, WP_User $user                                                                                |
-| algolia_users_index_settings                             | array $settings                                                                                             |
-| algolia_users_index_synonyms                             | array $synonyms                                                                                             |
-| algolia_index_replicas                                   | array $replicas, Algolia_Index $index                                                                       |
-| algolia\_{$index_id}_index_replicas                      | array $replicas, Algolia_Index $index                                                                       |
-| algolia_config                                           | array $config                                                                                               |
-| algolia_indexing_batch_size                              | int $batch_size (default: 100)                                                                              |
-| algolia\_{$index_id}_indexing_batch_size                 | int $batch_size                                                                                             |
-| algolia_templates_path                                   | string $path (default: 'algolia/')                                                                          |
-| algolia_template_locations                               | array $locations                                                                                            |
-| algolia_default_template                                 | string $template, string $file                                                                              |
-| algolia_search_params                                    | array $params                                                                                               |
-| algolia_search_order_by                                  | string $attribute_name                                                                                      |
-| algolia_search_order                                     | string $order                                                                                               |
-| algolia_should_override_search_with_instantsearch        | bool $bool (default: depending on configuration)                                                            |
-| algolia_post_images_sizes                                | array $sizes (default: only the 'thumbnail' size)                                                           |
-| algolia_get_post_images                                  | array $images (default: only the info about the 'thumbnail' size)                                           |
-| algolia_get_synced_indices_ids                           | array $ids                                                                                                  |
-| algolia_strip_patterns                                   | array $noise_patterns (default: regular expressions to strip comments, cdata, script, style, code, and pre) |
-| algolia_searchable_post_types                            | array $post_types                                                                                           |
-| algolia_native_search_index_id                           | string $index_id                                                                                            |
-| algolia_should_require_search_client                     | bool $bool, (default: true, loads the included Algolia search client library)                               |
+| Filter Name                                                  | Params                                                                                                        |
+|--------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
+| algolia\_autocomplete\_config                                | $config                                                                                                       |
+| algolia\_autocomplete\_input\_selector                       | string $input\_selector, defaults to "input[name='s']:not('.no-autocomplete')"                                |
+| algolia\_excluded\_post\_types                               | array $exclude, defaults to array( 'nav\_menu\_item', revision' )                                             |
+| algolia\_excluded\_taxonomies                                | array $exclude, defaults to array( 'nav_menu', link_category', 'post\_format' )                               |
+| algolia\_should\_index\_searchable\_post                     | bool $should\_index, WP\_Post $post                                                                           |
+| algolia\_searchable\_post\_{$post\_type}\_shared\_attributes | array $shared\_attributes, WP\_Post $post                                                                     |
+| algolia\_searchable\_posts\_index\_settings                  | array $settings                                                                                               |
+| algolia\_searchable\_post\_shared\_attributes                | array $shared\_attributes, WP\_Post $post                                                                     |
+| algolia\_searchable\_post\_content                           | string $content                                                                                               |
+| algolia\_searchable\_posts\_index\_synonyms                  | array $synonyms                                                                                               |
+| algolia\_should\_force\_settings\_update                     | bool $should\_force\_update (default: false), string $index\_id                                               |
+| algolia\_should\_index\_post                                 | bool $should\_index, WP\_Post $post                                                                           |
+| algolia\_post\_shared\_attributes                            | array $shared\_attributes, WP\_Post $post                                                                     |
+| algolia\_post\_{$post\_type}\_shared\_attributes             | array $shared\_attributes, WP\_Post $post                                                                     |
+| algolia\_post\_content                                       | string $content                                                                                               |
+| algolia\_post\_records                                       | array $records, WP\_Post $post                                                                                |
+| algolia\_post\_{$post\_type}\_records                        | array $records, WP\_Post                                                                                      |
+| algolia\_posts\_index\_settings                              | array $settings, string $post\_type                                                                           |
+| algolia\_posts\_{$post\_type}\_index\_settings               | array $settings                                                                                               |
+| algolia\_posts\_index\_synonyms                              | array $synonyms, string $post\_type                                                                           |
+| algolia\_posts\_{$post\_type}\_index\_synonyms               | array $synonyms                                                                                               |
+| algolia\_should\_index\_term                                 | bool $should\_index, WP\_Term/object $term                                                                    |
+| algolia\_term\_record                                        | array $record, WP\_Term/object$term                                                                           |
+| algolia\_term\_{$taxonomy}\_record                           | array $record, WP\_Term/object $term                                                                          |
+| algolia\_terms\_index\_settings                              | array $settings                                                                                               |
+| algolia\_terms\_{$taxonomy}\_index\_settings                 | array $settings                                                                                               |
+| algolia\_terms\_index\_synonyms                              | array $synonyms, string $taxonomy                                                                             |
+| algolia\_terms\_{$taxonomy}\_index\_synonyms                 | array $synonyms                                                                                               |
+| algolia\_should\_index\_user                                 | bool $should\_index, WP\_User $user                                                                           |
+| algolia\_user\_record                                        | array $record, WP\_User $user                                                                                 |
+| algolia\_users\_index\_settings                              | array $settings                                                                                               |
+| algolia\_users\_index\_synonyms                              | array $synonyms                                                                                               |
+| algolia\_index\_replicas                                     | array $replicas, Algolia\_Index $index                                                                        |
+| algolia\_{$index\_id}\_index\_replicas                       | array $replicas, Algolia\_Index $index                                                                        |
+| algolia\_config                                              | array $config                                                                                                 |
+| algolia\_indexing\_batch\_size                               | int $batch\\_size (default: 100)                                                                              |
+| algolia\_{$index\_id}\_indexing\_batch\_size                 | int $batch\\_size                                                                                             |
+| algolia\_templates\_path                                     | string $path (default: 'algolia/')                                                                            |
+| algolia\_template\_locations                                 | array $locations                                                                                              |
+| algolia\_default\_template                                   | string $template, string $file                                                                                |
+| algolia\_search\_params                                      | array $params                                                                                                 |
+| algolia\_search\_order\_by                                   | string $attribute\\_name                                                                                      |
+| algolia\_search\_order                                       | string $order                                                                                                 |
+| algolia\_should\_override\_search\_with\_instantsearch       | bool $bool (default: depending on configuration)                                                              |
+| algolia\_post\_image\_sizes                                  | array $sizes (default: only the 'thumbnail' size)                                                             |
+| algolia\_get\_post\_images                                   | array $images (default: only the info about the 'thumbnail' size)                                             |
+| algolia\_get\_synced\_indices\_ids                           | array $ids                                                                                                    |
+| algolia\_strip\_patterns                                     | array $noise\\_patterns (default: regular expressions to strip comments, cdata, script, style, code, and pre) |
+| algolia\_searchable\_post\_types                             | array $post\\_types                                                                                           |
+| algolia\_native\_search\_index\_id                           | string $index\\_id                                                                                            |
+| algolia\_should\_require\_search\_client                     | bool $bool, (default: true, loads the included Algolia search client library)                                 |
+| algolia\_changes\_watchers                                   | array $watchers (default: Post, Term, User watchers)                                                          |
+| algolia\_clear\_index\_if\_existing                          | bool $bool (default: true)                                                                                    |
+| algolia\_get\_post\_object\_id                               | string $value Post ID concatenated with the index of the split post record. Separated by dash                 |
+| algolia\_http\_client\_options                               | array $options Array of HttpClientInterface options                                                           |
+| algolia\_indices                                             | array $indices Array of available indices to load                                                             |
+| algolia\_load\_scripts\_in\_footer                           | bool $value Filters whether or not to load javascript assets in the footer. (default: true)                   |
+| algolia\_re\_index\_records                                  | array $records Array of records to be re-indexed                                                              |
+| algolia\_search\_highlighting\_enable\_bundled\_styles       | bool $value Whether or not to output hightlight styles. (default: true)                                       |
+| algolia\_search\_highlighting\_enabled                       | bool $value Whether or not highlight is enabled. (default: true)                                              |
+| algolia\_searchable\_post\_records                           | array $records, WP\_Post $post                                                                                |
+| algolia\_searchable\_post\_{$post\_type}\_records            | array $records, WP\_Post $post                                                                                |
+| algolia\_should\_filter\_query                               | bool $should\_filter, WP\_Query $query                                                                        |
+| algolia\_theme\_templates\_dirname                           | string $path Name of the folder to look for in the active theme                                               |
+| algolia\_ua\_integration\_name                               | string $value Name to use for the integration user agent                                                      |
+| algolia\_ua\_integration\_version                            | string $value Version use for the integration user agent                                                      |
+| algolia\_watch\_post\_meta\_keys                             | array $keys, int $object\_id. Array of post meta keys to watch for changes on to trigger update               |
