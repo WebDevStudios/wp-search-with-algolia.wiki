@@ -6,10 +6,6 @@ By default, this plugin will ensure that your WordPress content that is flagged 
 
 ---
 
-This behavior does not rely on CRON, but uses a custom private post_type `algolia_task`.
-
----
-
 Automatic synchronization is supported for 3 types of content:
 - Post Types,
 - Taxonomies,
