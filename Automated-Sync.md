@@ -72,7 +72,6 @@ function filter_user( $should_index, $user ) {
 
     return $user->ID !== 1;
 }
-
 add_filter( 'algolia_should_index_user', 'filter_user', 10, 2 );
 ```
 
@@ -80,7 +79,7 @@ In the above example, a user with ID 1 would never get indexed.
 
 Also note how the filter returns `false` if the decision has already been made not to index the content.
 
-**Another example to exclude posts from the searchable_posts index where the noindex option from the Yoast SEO plugin is set to "noindex"**
+**Another example option to exclude posts from the searchable_posts index is where the noindex option from the Yoast SEO plugin is set to "noindex"**
 
 ---
 
@@ -126,11 +125,12 @@ In this example, the `page` post type is excluded from the `searchable_posts` in
  */
 function exclude_post_types( $should_index, WP_Post $post )
 {
-    // Add all post types you don't want to make searchable.
-    $excluded_post_types = array( 'page' );
     if ( false === $should_index ) {
         return false;
     }
+
+    // Add all post types you don't want to make searchable.
+    $excluded_post_types = array( 'page' );
 
     return ! in_array( $post->post_type, $excluded_post_types, true );
 }
@@ -146,11 +146,18 @@ By default, the plugin will only index post types that are not flagged as exclud
 If you want to manually determine the post types to index, you can use the `algolia_searchable_post_types` filter:
 
 ```php
-add_filter( 'algolia_searchable_post_types', function( $post_types ) {
+<?php
+/**
+ * @param array $post_types
+ *
+ * @return array
+ */
+function exclude_searcbable_post_types( $post_types ) {
     $post_types[] = 'custom_post_type';
 
     return $post_types;
-} );
+}
+add_filter( 'algolia_searchable_post_types', 'exclude_searcbable_post_types' );
 ```
 
 **Exclude a post by it's ID**
@@ -182,7 +189,14 @@ Every time a change of your content is detected, see [previous section](#trigger
 You can disable automatic synchronization by removing all of the watchers using the `algolia_changes_watchers` filter:
 
 ```php
-add_filter( 'algolia_changes_watchers', function() {
-    return array();
-} );
+<?php
+/**
+ * @param array $watcehrs
+ *
+ * @return array
+ */
+function remove_all_changes_watchers( $watchers ) {
+    return [];
+}
+add_filter( 'algolia_changes_watchers', 'remove_all_changes_watchers' );
 ```
