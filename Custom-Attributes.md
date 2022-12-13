@@ -47,30 +47,30 @@ Here is our plugin code to be able to track visits:
 ```php
 <?php
 
-function vm_increment_post_counter() {
+function my_increment_post_counter() {
     if ( ! is_singular() ) {
         return;
     }
 
     $post = get_post();
-    vm_increment_post_visit_count( $post->ID );
+    my_increment_post_visit_count( $post->ID );
 }
 
-function vm_get_post_visit_count( $post_id ) {
-    return (int) get_post_meta( $post_id, 'vm_visits_counter', true );
+function my_get_post_visit_count( $post_id ) {
+    return (int) get_post_meta( $post_id, 'my_visits_counter', true );
 }
 
-function vm_increment_post_visit_count( $post_id ) {
-    $visits_count = vm_get_post_visit_count( $post_id );
-    update_post_meta( $post_id, 'vm_visits_counter', (string) ++$visits_count, (string) --$visits_count);
+function my_increment_post_visit_count( $post_id ) {
+    $visits_count = my_get_post_visit_count( $post_id );
+    update_post_meta( $post_id, 'my_visits_counter', (string) ++$visits_count, (string) --$visits_count);
 }
 
-add_filter( 'wp', 'vm_increment_post_counter' );
+add_filter( 'wp', 'my_increment_post_counter' );
 ```
 
 The counter is stored in a post_meta field. The value is only incremented when on a singule post page.
 
-There is also a function to get the current post visits count: `vm_get_post_visit_count`.
+There is also a function to get the current post visits count: `my_get_post_visit_count`.
 
 ## Push Your Visits Count To Algolia
 
@@ -79,13 +79,13 @@ Now that you have a way to retrieve visits count for every post, you can add it 
 ```php
 <?php
 
-function vm_post_shared_attributes( array $shared_attributes, WP_Post $post) {
-    $shared_attributes['visits_count'] = vm_get_post_visit_count( $post->ID );
+function my_post_shared_attributes( array $shared_attributes, WP_Post $post) {
+    $shared_attributes['visits_count'] = my_get_post_visit_count( $post->ID );
 
     return $shared_attributes;
 }
 
-add_filter( 'algolia_post_shared_attributes', 'vm_post_shared_attributes', 10, 2 );
+add_filter( 'algolia_post_shared_attributes', 'my_post_shared_attributes', 10, 2 );
 ```
 
 Now, every time a record is prepared to be sent to Algolia, the `visits_count` attribute will be added.
@@ -106,7 +106,7 @@ array(
 );
 ```
 
-To understand the best way to customize the ranking, please read [Algolia's way of ranking with TIE breaking algorithm](https://www.algolia.com/doc/relevance/ranking#ranking-formula-a-tie-breaking-algorithm).
+To understand the best way to customize the ranking, please read [Algolia's way of ranking with TIE breaking algorithm](https://www.algolia.com/doc/guides/managing-results/relevance-overview/#ranking-formula-a-tie-breaking-algorithm).
 
 For this example, you will insert your `visits_count` in the first position of the custom ranking rules. In a real scenario, you might need to consider making different ranges of visit counts like:
 
@@ -121,7 +121,7 @@ Let's implement the settings adjustment:
 ```php
 <?php
 
-function vm_posts_index_settings( array $settings ) {
+function my_posts_index_settings( array $settings ) {
     $custom_ranking = $settings['customRanking'];
     array_unshift( $custom_ranking, 'desc(visits_count)' );
     $settings['customRanking'] = $custom_ranking;
@@ -129,7 +129,7 @@ function vm_posts_index_settings( array $settings ) {
     return $settings;
 }
 
-add_filter( 'algolia_posts_index_settings', 'vm_posts_index_settings' );
+add_filter( 'algolia_posts_index_settings', 'my_posts_index_settings' );
 ```
 
 ## Secure Your Sensitive Data
@@ -143,13 +143,13 @@ Here you adjust your settings:
 ```php
 <?php
 
-function vm_posts_index_settings( array $settings ) {
+function my_posts_index_settings( array $settings ) {
     $custom_ranking = $settings['customRanking'];
     array_unshift( $custom_ranking, 'desc(visits_count)' );
     $settings['customRanking'] = $custom_ranking;
 
     // Protect our sensitive data.
-    $protected_attributes = array();
+    $protected_attributes = [];
 
     if ( isset( $settings['unretrievableAttributes'] ) ) {
         // Ensure we merge our values with the existing ones if available.
@@ -165,7 +165,7 @@ function vm_posts_index_settings( array $settings ) {
 
 ---
 
-After making changes to settings, you need to re-index the indices. To do so, click on the `Re-index` button on the admin page of this plugin.
+After making changes to settings, you need to re-index the indices. To do so, click on the `re-index` buttons on the admin pages of this plugin, for the appropriate index being used.
 
 ---
 
@@ -185,36 +185,36 @@ Here is the complete plugin source code:
 Plugin Name: Visits Matter
 */
 
-function vm_increment_post_counter() {
+function my_increment_post_counter() {
     if ( ! is_singular() ) {
         return;
     }
 
     $post = get_post();
-    vm_increment_post_visit_count( $post->ID );
+    my_increment_post_visit_count( $post->ID );
 }
 
-function vm_get_post_visit_count( $post_id ) {
-    return (int) get_post_meta( $post_id, 'vm_visits_counter', true );
+function my_get_post_visit_count( $post_id ) {
+    return (int) get_post_meta( $post_id, 'my_visits_counter', true );
 }
 
-function vm_increment_post_visit_count( $post_id ) {
-    $visits_count = vm_get_post_visit_count( $post_id );
-    update_post_meta( $post_id, 'vm_visits_counter', (string) ++$visits_count, (string) --$visits_count);
+function my_increment_post_visit_count( $post_id ) {
+    $visits_count = my_get_post_visit_count( $post_id );
+    update_post_meta( $post_id, 'my_visits_counter', (string) ++$visits_count, (string) --$visits_count);
 }
 
-add_filter( 'wp', 'vm_increment_post_counter' );
+add_filter( 'wp', 'my_increment_post_counter' );
 
 
-function vm_post_shared_attributes( array $shared_attributes, WP_Post $post) {
-    $shared_attributes['visits_count'] = vm_get_post_visit_count( $post->ID );
+function my_post_shared_attributes( array $shared_attributes, WP_Post $post) {
+    $shared_attributes['visits_count'] = my_get_post_visit_count( $post->ID );
 
     return $shared_attributes;
 }
 
-add_filter( 'algolia_post_shared_attributes', 'vm_post_shared_attributes', 10, 2 );
+add_filter( 'algolia_post_shared_attributes', 'my_post_shared_attributes', 10, 2 );
 
-function vm_posts_index_settings( array $settings ) {
+function my_posts_index_settings( array $settings ) {
     $custom_ranking = $settings['customRanking'];
     array_unshift( $custom_ranking, 'desc(visits_count)' );
     $settings['customRanking'] = $custom_ranking;
@@ -233,6 +233,5 @@ function vm_posts_index_settings( array $settings ) {
     return $settings;
 }
 
-add_filter( 'algolia_posts_index_settings', 'vm_posts_index_settings' );
-
+add_filter( 'algolia_posts_index_settings', 'my_posts_index_settings' );
 ```
