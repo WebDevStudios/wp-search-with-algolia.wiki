@@ -76,7 +76,7 @@ function my_posts_index_settings( array $settings ) {
     $settings['searchableAttributes'][] = 'unordered(bio)';
 
     // Make Algolia return a pre-computed snippet of 50 chars as part of the result set.
-    // @see https://www.algolia.com/doc/api-client/ruby/parameters#attributestohighlight
+    // @see https://www.algolia.com/doc/api-reference/api-parameters/#highlighting-snippeting
     $settings['attributesToSnippet'][] = 'bio:50';
 
     // Always return the value we are filtering.
@@ -90,9 +90,9 @@ You can integrate your custom metrics in the ranking algorithm of Algolia. That 
 
 In this example, let's say you are a company selling videos on your WordPress website. Your website is tracking the number of views of each video in a custom attribute called `view_count`.
 
-In this example we will show you how to add the `view_count` attribute to the custom ranking. The idea being that if several videos are considered a good match regarding the current user's search query, we will order the results based on the `view_count`. Read more about custom ranking here: https://www.algolia.com/doc/guides/relevance/ranking#custom-ranking
+In this example we will show you how to add the `view_count` attribute to the custom ranking. The idea being that if several videos are considered a good match regarding the current user's search query, we will order the results based on the `view_count`. Read more about custom ranking here: https://www.algolia.com/doc/guides/managing-results/must-do/custom-ranking/#custom-ranking
 
-Note that you can add as many attributes to the custom ranking as you want. The order in which the attributes appear in the custom ranking matters as under the hood, Algolia uses a Tie Breaking algorithm. Read more about it here: https://www.algolia.com/doc/guides/relevance/ranking#ranking-formula-a-tie-breaking-algorithm
+Note that you can add as many attributes to the custom ranking as you want. The order in which the attributes appear in the custom ranking matters as under the hood, Algolia uses a Tie Breaking algorithm. Read more about it here: https://www.algolia.com/doc/guides/managing-results/must-do/custom-ranking/#algolias-ranking-strategy
 
 Here we assume you already made it so that the `view_count` is pushed to the `posts_video` index as explained in the '[push custom fields to Algolia](#push-custom-fields-to-algolia)' section.
 
