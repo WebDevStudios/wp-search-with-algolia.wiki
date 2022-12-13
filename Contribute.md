@@ -2,7 +2,7 @@ Are you a user, developer, designer or translator? The Algolia community needs y
 
 ## Feature Request & Bug Report
 
-The source code of the plugin is available on github here: https://github.com/WebDevStudios/wp-search-with-algolia
+The source code of the plugin is available on GitHub here: https://github.com/WebDevStudios/wp-search-with-algolia
 
 Feel free to open an issue for any Feature Request or Bug Report.
 
@@ -12,7 +12,7 @@ Ensure you have read the [FAQ](Frequently-Asked-Questions) before posting.
 
 Is the plugin not translated in your language?
 
-You can grab the .pot file here: https://github.com/WebDevStudios/wp-search-with-algolia/blob/master/languages/wp-search-with-algolia.pot
+You can grab the .pot file here: https://github.com/WebDevStudios/wp-search-with-algolia/blob/main/languages/wp-search-with-algolia.pot
 
 Send us a Pull Request.
 
