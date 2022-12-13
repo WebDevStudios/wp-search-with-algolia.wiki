@@ -166,7 +166,12 @@ The following snippet excludes the post with ID `18517`.
 
 ```php
 <?php
-
+/**
+ * @param bool    $should_index
+ * @param WP_Post $post
+ *
+ * @return bool
+ */
 function filter_post( $should_index, WP_Post $post )
 {
     if ( 18517 === $post->ID ) {
