@@ -124,8 +124,8 @@ When no results are found, autocomplete.js will display a specific template. To 
 ```html
 <script type="text/html" id="tmpl-autocomplete-empty">
   <div class="autocomplete-empty">
-    <?php esc_html_e( 'No results matched your query ', 'algolia' ); ?>
-    <span class="empty-query">{{ data.query }}"</span>
+    <?php esc_html_e( 'No results matched your query ', 'wp-search-with-algolia' ); ?>
+    <span class="empty-query">"{{ data.query }}"</span>
   </div>
 </script>
 ```
