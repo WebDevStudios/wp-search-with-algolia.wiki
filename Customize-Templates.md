@@ -25,6 +25,8 @@ By default, the plugin will look for the template files in your theme in differe
 4. At custom locations as explained in [Customize template names and location](#customize-template-names-and-location)
 5. In the plugin's `templates` folder if none of the preceeding matched.
 
+All of these will still search relative to your active theme location.
+
 ---
 
 **The first matching template found will be used. Even if you defined a custom directory as is explained in the next section, if a template is found in `wp-content/themes/yourtheme/algolia/*`, then the later template would be used.**
