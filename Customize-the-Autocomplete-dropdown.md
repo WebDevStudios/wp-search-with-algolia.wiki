@@ -150,7 +150,7 @@ sources.push({
 autocomplete(/* .... */);
 ```
 
-You can read more about multi source/category autocomplete.js implementation in [this tutorial](https://www.algolia.com/doc/guides/search/auto-complete#multi-category) from Algolia's official documentation.
+You can read more about multi source/category autocomplete.js implementation in [this tutorial](https://www.algolia.com/doc/guides/building-search-ui/ui-and-ux-patterns/autocomplete/js/#multi-category) from Algolia's official documentation.
 
 ## Look & feel
 
