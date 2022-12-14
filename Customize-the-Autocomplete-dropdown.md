@@ -6,6 +6,10 @@ Customize your drop-down menu that appears underneath every search bar of your W
 
 ---
 
+**Reminder**: This document is current for Autocomplete version 0.38.0 and earlier, as of December 2022.
+
+---
+
 ## Introduction
 
 *The autocomplete experience can be enabled in the **Autocomplete** section of the plugin.*
