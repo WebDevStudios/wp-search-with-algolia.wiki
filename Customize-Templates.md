@@ -90,7 +90,7 @@ In the next example, we make it so that the templates will be loaded from:
  *
  * @return array
  */
-function yourtheme_algolia_template_locations( array $locations, $file ) {
+function my_algolia_template_locations( array $locations, $file ) {
     if ( $file === 'autocomplete.php' ) {
         $locations[] = 'search/algolia-autocomplete.php';
     } elseif ( $file === 'instantsearch.php' ) {
@@ -101,7 +101,7 @@ function yourtheme_algolia_template_locations( array $locations, $file ) {
 }
 
 // functions.php in your theme's root directory.
-add_filter( 'algolia_template_locations', 'yourtheme_algolia_template_locations', 10, 2 );
+add_filter( 'algolia_template_locations', 'my_algolia_template_locations', 10, 2 );
 ```
 ---
 
