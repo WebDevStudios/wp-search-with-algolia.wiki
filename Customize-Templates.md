@@ -42,10 +42,10 @@ Here is an example that lets you place your template files for customizing the A
 ```php
 <?php
 // functions.php in your theme's root directory.
-
-add_filter( 'algolia_templates_path', function() {
+function my_theme_custom_template_path() {
     return 'partials/';
-} );
+}
+add_filter( 'algolia_templates_path', 'my_theme_custom_template_path' );
 ```
 
 ---
