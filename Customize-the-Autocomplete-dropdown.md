@@ -12,7 +12,7 @@ Customize your drop-down menu that appears underneath every search bar of your W
 
 The autocomplete dropdown menu is powered by **autocomplete.js**, a JavaScript library that eases the process of building rich dropdown menus.
 
-Please look at the [github repository of the autocomplete.js library](https://github.com/algolia/autocomplete.js/) for more details.
+Please look at the [github repository of the autocomplete.js library](https://github.com/algolia/autocomplete) for more details.
 
 ---
 
@@ -28,7 +28,7 @@ You can then edit the `algolia/autocomplete.php` file to customize the autocompl
 
 ---
 
-**All autocomplete.js templates use underscore templating. Learn more in the [complete underscore templates documentation](http://www.2ality.com/2012/06/underscore-templates.html).**
+**All autocomplete.js templates use underscore templating. Learn more in the [complete underscore templates documentation](https://2ality.com/2012/06/underscore-templates.html).**
 
 ---
 
