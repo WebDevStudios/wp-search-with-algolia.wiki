@@ -8,4 +8,4 @@ The Algolia search engine is language-agnostic: both alphabet-based and symbol-b
 
 However, the WordPress admin user interface of the plugin is in English for now.
 
-Internationalization (I18n) has been implemented by following the [WordPress principles found here](https://developer.wordpress.org/plugins/internationalization/).
+Internationalization (i18n) has been implemented by following the [WordPress principles found here](https://developer.wordpress.org/plugins/internationalization/).
