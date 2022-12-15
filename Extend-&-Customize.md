@@ -6,7 +6,7 @@ The plugin has been built with extensibility in mind. The plugin provides filter
 
 ---
 
-**You should never modify files inside the `wp-content/plugins` directory.**
+**You should never modify files inside the `wp-content/plugins/wp-search-with-algolia` directory.**
 
 ---
 
