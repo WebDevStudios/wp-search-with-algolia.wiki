@@ -32,6 +32,8 @@ _More than likely,_ “Yes”<sup>*</sup>.
 
 For themes that implement standard WordPress search functionality, there should be no issues with either the `Use Algolia in the backend` or the `Use Algolia with Instantsearch.js` search page options.
 
+Anyone on WP Search with Algolia version 2.3.x or lower, at time of this writing, *should* be compatible. The version of Autocomplete at this WPSwA version is still 0.38.x. Be aware that Autocomplete version 1.x changes how it finds and appends a search box and looks for `<div id="autocomplete"></div>` instead of `<form><input type="text" name="s" /></form>`
+
 <sup>*</sup>Be aware that some themes and plugins modify WP_Query and/or implement their own custom search behavior that may not be compatible, and can potentially cause conflicts with the `Use Algolia in the backend` option for the search page. If that appears to affect you, try the `Use Algolia with Instantsearch.js` option to see if that resolves your issue.
 
 ### My data is out of sync with Algolia
