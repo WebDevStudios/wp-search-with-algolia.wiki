@@ -1,8 +1,8 @@
-A guide to setting up the WP Search with Algolia (WPSWA) plugin.
+A guide to setting up the WP Search with Algolia (WPSwA) plugin.
 
 ## Algolia Credentials
 
-When logged into the WordPress Dashboard, find the Algolia Search entry in the left-hand admin menu and click on it.
+When logged into the WordPress Dashboard, find the "Algolia Search" entry in the left-hand admin menu and click on it.
 
 You will be presented with the Settings page where you configure your Algolia credentials:
 
@@ -10,7 +10,7 @@ You will be presented with the Settings page where you configure your Algolia cr
 
 If you do not have an Algolia account yet, you can create one for free at [https://www.algolia.com/users/sign_up](https://www.algolia.com/users/sign_up).
 
-Once you have created your account and you have signed in, access your Algolia API keys by going to [https://www.algolia.com/api-keys](https://www.algolia.com/api-keys).
+Once you have created your account and you have signed in, access your Algolia API keys by going to [https://www.algolia.com/api-keys](https://www.algolia.com/account/api-keys/).
 
 [[/images/Getting-Started-algolia-api-keys.png|Screenshot of the API Keys screen in the Algolia User Dashboard]]
 
@@ -33,7 +33,7 @@ Once you have correctly provided WordPress with your Algolia keys, you will see 
 
 ## Search Page
 
-The Algolia Search -> Search Page settings screen allows you to configure how WPSWA will affect your WordPress search page functionality.
+The Algolia Search -> Search Page settings screen allows you to configure how WPSwA will affect your WordPress search page functionality.
 
 This settings page also offers "Re-index search page records" and "Push Settings" buttons at the top of the page.
 
@@ -50,7 +50,7 @@ Content will be indexed in the `searchable_posts` index, but it will not affect 
 
 ---
 
-This option can be useful when you only need WPSWA to index your WordPress content. For example, if you intend to...
+This option can be useful when you only need WPSwA to index your WordPress content. For example, if you intend to...
 - Make your content searchable from another site that implements Algolia
 - Build a custom search UI with your own Algolia client implementations
 - Build a headless WordPress site and your own Algolia client implementations
@@ -91,7 +91,7 @@ If you experience issues with this option, try the `Use Algolia in the backend` 
 **Please note that the plugin is shipped with some sensible default styling rules but it could require some CSS adjustments to provide an optimal search experience.**
 
 ---
-WPSWA always creates a `searchable_posts` index.
+WPSwA always creates a `searchable_posts` index.
 
 Both the `Use Algolia in the backend` and `Use Algolia with Instantsearch.js` options use the `searchable_posts` index for the Search Page feature.
 
@@ -99,7 +99,11 @@ There is currently no user interface to configure what will be indexed in the `s
 
 ## Autocomplete
 
-The Algolia Search -> Autocomplete settings screen allows you to configure WPSWA to display drop down results in WordPress search forms that appear outside of the search page, such as the default WordPress [Search widget](https://wordpress.org/support/article/appearance-widgets-screen/#descriptions-of-each-widget) (i.e. form inputs identified by `name='s'`).
+
+
+The Algolia Search -> Autocomplete settings screen allows you to configure WPSwA to display drop down results in WordPress search forms that appear outside of the search page, such as the default WordPress [Search widget](https://wordpress.org/support/article/appearance-widgets-screen/#descriptions-of-each-widget) (i.e. form inputs identified by `name='s'`)<sup>*</sup>.
+
+<sup>*</sup> For WPSwA 2.3.x and earlier
 
 To enable the Autocomplete feature, check the `Enable autocomplete` box above the configuration table.
 
@@ -123,12 +127,13 @@ However, some users may wish to display results in the Autocomplete drop down by
 
 The WP Search with Algolia plugin uses WordPress core features such as **Post Types**, **Taxonomies** and **Users** to find potential content types for indexing. Any plugin creating new *Post Types* or *Taxonomies* will also be listed here as eligible for synchronization with Algolia.
 
+The order of the content types are draggable and able to be re-arranged. The order that the checked items are listed is the order in which they show in the Autocomplete dropdown results.
+
 | Setting name        | Description                                                          |
 |:--------------------|:-------------------------------------------------------------------- |
 | **Enable**          | Make search results for this index available to autocomplete.        |                                                                                            
 | **Index**           | The type of data and the name of the index in the Algolia dashboard. |
-| **Max Suggestions** | The maximum number of suggestions to display for this index. <br> Only the `n` most relevant search results will be displayed. Others will be discarded.                                                         |
-| **Position**        | Determines the display position of suggestions in relation to the other Autocomplete enabled indices. <br> The higher the position, the lower the section will be in the display.                                  |
+| **Max Suggestions** | The maximum number of suggestions to display for this index. <br> Only the `n` most relevant search results will be displayed. Others will not be shown.                                                         |
 
 **Please note: Configuration of indices on the Autocomplete settings page _**does not**_ configure the index used by the Search Page with the `Use Algolia in the backend`, or the `Use Algolia with Instantsearch.js` options. The Search Page uses the `searchable_posts` index. Autocomplete can be configured to use the `searchable_posts` index as well, but it can also be configured to use independent indices for a given content type.**
 
@@ -148,6 +153,6 @@ If you would like to learn more about Algolia and how you can benefit from it, g
 
 ---
 
-**Struggling with something? Check out the [Q&A section](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Frequently-Asked-Questions).**
+**Struggling with something? Check out the [FAQ section](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Frequently-Asked-Questions).**
 
 ---
