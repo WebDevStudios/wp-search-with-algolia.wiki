@@ -58,9 +58,10 @@ Here is a way to increase the number of items indexed on each PHP indexing proce
 ```php
 <?php
 
-add_filter( 'algolia_indexing_batch_size', function() {
+function my_increase_indexing_batch_size() {
     return 200;
-} );
+}
+add_filter( 'algolia_indexing_batch_size', 'my_increase_indexing_batch_size' );
 ```
 
 If indexing doesn't work after the change, it probably means you pushed the number too high.
@@ -78,14 +79,14 @@ Yes. You can do so by using the `algolia_user_record` filter:
  *
  * @return array
  */
-function custom_user_record( array $record, WP_User $user ) {
+function my_custom_user_record( array $record, WP_User $user ) {
     $record['custom_field'] = get_user_meta( $user->ID, 'custom_field', true );
     /* Add as many as you want. */
 
     return $record;
 }
 
-add_filter( 'algolia_user_record', 'custom_user_record', 10, 2 );
+add_filter( 'algolia_user_record', 'my_custom_user_record', 10, 2 );
 ```
 
 ### Can I use custom thumbnail sizes?
@@ -102,11 +103,13 @@ The plugin does not push all thumbnail sizes by default to avoid huge record pay
 
 ```php
 <?php
-add_filter('algolia_post_images_sizes', function($sizes) {
+
+function my_extra_post_images_sizes( $sizes ) {
     $sizes[] = 'medium';
 
     return $sizes;
-});
+}
+add_filter( 'algolia_post_images_sizes', 'my_extra_post_images_sizes' );
 ```
 
 ### My issue is not listed here, what to do?
