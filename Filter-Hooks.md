@@ -11,8 +11,15 @@ The plugin has an exclude mechanism to not display certain post types in the adm
 By default, the following post types are disabled:
 - nav_menu_item
 - revision
-- algolia_task
-- algolia_log
+- custom_css
+- customize_changeset
+- oembed_cache
+- user_request
+- wp_block
+- wp_global_styles
+- wp_navigation
+- wp_template
+- wp_template_part
 - kr_request_token
 - kr_access_token
 - deprecated_log
