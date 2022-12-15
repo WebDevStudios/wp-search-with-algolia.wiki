@@ -15,25 +15,26 @@ Every third party plugin offering new post types will automatically be available
 
 By default here are the attributes that get pushed to Algolia for every post:
 
-| Attribute Name    | Description                                                                                    |
-|:------------------|:-----------------------------------------------------------------------------------------------|
-| objectID          | The unique identifier for this record.                                                         |
-| post_id           | The unique identifier for the post.                                                            |
-| post_type         | The post type slug.                                                                            |
-| post_type_label   | The post type nice-name.                                                                       |
-| post_title        | The title of the post.                                                                         |
-| post_excerpt      | The excerpt of the post. An empty string if not available.                                     |
-| post_date         | The first publication date as a unix timestamp.                                                |
-| post_modified     | The last time the post was updated as a unix timestamp.                                        |
-| comment_count     | The number of comments for the post.                                                           |
-| menu_order        | Position in the menu.                                                                          |
-| post_author       | The post author as an array containing the `author_ID`, the `display_name` and the `user_url`. |
-| thumbnail_url     | The url to the featured image of the post.                                                     |
-| permalink         | The url to the public page of the post.                                                        |
-| post_mime_type    | The Mime Type of the post, available only for Medias (attachments).                            |
-| taxonomy_post_tag | An array of strings representing the post tags.                                                |
-| taxonomy_category | An array of strings representing categories the post is attached to.                           |
-| is_sticky         | 1 if the post is marked as sticky, 0 otherwise.                                                |
+| Attribute Name    | Description                                                                                                      |
+|:------------------|:-----------------------------------------------------------------------------------------------------------------|
+| objectID            | The unique identifier for this record.                                                                         |
+| post_id             | The unique identifier for the post.                                                                            |
+| post_type           | The post type slug.                                                                                            |
+| post_type_label     | The post type nice-name.                                                                                       |
+| post_title          | The title of the post.                                                                                         |
+| post_excerpt        | The excerpt of the post. An empty string if not available.                                                     |
+| post_date           | The first publication date as a unix timestamp.                                                                |
+| post_date_formatted | The post date formatted based on `date_format` option                                                          |
+| post_modified       | The last time the post was updated as a unix timestamp.                                                        |
+| comment_count       | The number of comments for the post.                                                                           |
+| menu_order          | Position in the menu.                                                                                          |
+| post_author         | The post author as an array containing the `author_ID`, the `display_name`the `user_url` and the `user_login`. |
+| thumbnail_url       | The url to the featured image of the post.                                                                     |
+| permalink           | The url to the public page of the post.                                                                        |
+| post_mime_type      | The Mime Type of the post, available only for Medias (attachments).                                            |
+| taxonomy_post_tag   | An array of strings representing the post tags.                                                                |
+| taxonomy_category   | An array of strings representing categories the post is attached to.                                           |
+| is_sticky           | 1 if the post is marked as sticky, 0 otherwise.                                                                |
 
 The above attributes are what are called `shared attributes`.
 
