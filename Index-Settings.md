@@ -4,7 +4,7 @@ Understand the indices default settings and how to customize the ranking.
 
 Algolia allows you to configure your indices to improve the relevancy of your search results.
 
-Each index comes with its own customizable settings. A complete list of the settings parameters can be found in the Algolia documentation at https://www.algolia.com/doc/php#index-settings.
+Each index comes with its own customizable settings. A complete list of the settings parameters can be found in the Algolia documentation at https://www.algolia.com/doc/api-client/getting-started/install/php/?client=php#index-settings.
 
 This plugin automatically configures each index with some default settings. You can customize the settings by using filters.
 
@@ -22,7 +22,7 @@ Before telling you about the default settings per content type and how to custom
 Refers to the attributes that the search will be based on. By default, this will list all of the text attributes that the user would like to search. Unless the attribute name is inside of an `unordered()` function call, word match position matters. This means that if a word is found earlier in the indexed attribute, it will be considered a better match.
 
 **customRanking**
-Internally, the Algolia Search engine uses a tie breaking algorithm, which means that at every step of the search process, it will keep only the most relevant results by applying every available ranking algorithm. There are a lot of ranking strategies provided out of the box, like `typo`, `geo`, etc. If the search engine has more results to offer than expected, Algolia considers it best practice to provide the engine with some custom metrics to make the best decision. This plugin provides defaults so that your search results are as accurate as possible. However, these defaults can be customized.
+Internally, the Algolia Search engine uses a tie breaking algorithm, which means that at every step of the search process, it will keep only the most relevant results by applying every available ranking algorithm. There are a lot of ranking strategies provided out of the box, specifically `typo`,`geo`,`words`,`filters`,`proximity`,`attribute`,`exact`,`custom`. If the search engine has more results to offer than expected, Algolia considers it best practice to provide the engine with some custom metrics to make the best decision. This plugin provides defaults so that your search results are as accurate as possible. However, these defaults can be customized.
 
 **attributesForDistinct**
 For the `post` content type, multiple records for the same item are stored in Algolia. The reason for this is explained on the [index schema](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Index-Schemas) page. Even though multiple records are stored in Algolia for a unique `post`, only one post is displayed in the results. For this, the Algolia `attributeForDistinct` & `distinct` features are used. These are similar to the SQL `DISTINCT` feature. By using this feature, the search engine will only return the most relevant record for a given query.
@@ -32,7 +32,7 @@ Algolia allows you to prepare your records for faceting. Faceting is the feature
 
 ---
 
-To further optimize the search relevancy for your needs, please see Algolia's relevancy documentation at https://www.algolia.com/doc#relevance.
+To further optimize the search relevancy for your needs, please see Algolia's relevancy documentation at https://www.algolia.com/doc/guides/managing-results/relevance-overview/.
 
 ---
 
@@ -153,7 +153,6 @@ function custom_posts_index_settings( array $settings ) {
 
     return $settings;
 }
-
 add_filter( 'algolia_posts_index_settings', 'custom_posts_index_settings' );
 ```
 
@@ -168,7 +167,6 @@ function custom_pages_index_settings( array $settings ) {
 
     return $settings;
 }
-
 add_filter( 'algolia_posts_page_index_settings', 'custom_pages_index_settings' );
 
 // OR customize for posts only.
@@ -177,7 +175,6 @@ function custom_posts_index_settings( array $settings ) {
 
     return $settings;
 }
-
 add_filter( 'algolia_posts_post_index_settings', 'custom_posts_index_settings' );
 
 ```
@@ -194,6 +191,5 @@ function custom_posts_index_settings( array $settings ) {
 
     return $settings;
 }
-
 add_filter( 'algolia_posts_index_settings', 'custom_posts_index_settings' );
 ```
