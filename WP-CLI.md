@@ -2,13 +2,13 @@ WP-CLI Algolia commands.
 
 ## Introduction
 
-WP-CLI is an extensible third party [Command Line tool for WordPress](http://wp-cli.org/).
+WP-CLI is an extensible third party [Command Line tool for WordPress](https://wp-cli.org/).
 
 This plugin ships with WP-CLI commands.
 
 ## Installation
 
-To setup WP-CLI, please read its [official documentation](http://wp-cli.org/#installing).
+To setup WP-CLI, please read its [official documentation](https://wp-cli.org/#installing).
 
 ---
 
