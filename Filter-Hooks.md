@@ -31,14 +31,13 @@ For example, if you have a plugin that is introducing a custom content type, but
 
 ```php
 <?php
-
-function mb_exclude_custom_post_type( array $exclude ) {
+function my_exclude_custom_post_type( array $exclude ) {
     $exclude[] = 'custom_post_type';
 
     return $exclude;
 }
 
-add_filter( 'algolia_excluded_post_types', 'mb_exclude_custom_post_type' );
+add_filter( 'algolia_excluded_post_types', 'my_exclude_custom_post_type' );
 ```
 
 Your custom_post_type will no longer appear for indexing in the indexing screen. This will also disable tasks being generated for that content type.
