@@ -27,7 +27,6 @@ function add_locales_to_records( array $attrs, WP_Post $post ) {
     }
     return $attrs;
 }
-
 add_filter( 'algolia_post_shared_attributes', 'add_locales_to_records', 10, 2 );
 add_filter( 'algolia_searchable_post_shared_attributes', 'add_locales_to_records', 10, 2 );
 
@@ -37,7 +36,6 @@ function add_locale_to_facets( array $settings ) {
 
     return $settings;
 }
-
 add_filter( 'algolia_searchable_posts_index_settings', 'add_locale_to_facets' );
 add_filter( 'algolia_posts_index_settings', 'add_locale_to_facets' );
 
@@ -45,7 +43,6 @@ add_filter( 'algolia_posts_index_settings', 'add_locale_to_facets' );
 function enqueue_locale() {
     wp_add_inline_script( 'algolia-search', sprintf('var current_locale = "%s";', get_locale()), 'before' );
 }
-
 add_action( 'wp_enqueue_scripts', 'enqueue_locale', 99 );
 
 ```
