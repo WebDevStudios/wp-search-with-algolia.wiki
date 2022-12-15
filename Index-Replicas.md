@@ -31,7 +31,7 @@ The `price` field is not natively available in WordPress, here we assume it is a
 
 ---
 
-```
+```php
 <?php
 
 /**
@@ -48,13 +48,12 @@ function my_products_index_replicas( array $replicas, Algolia_Index $index ) {
 
     return $replicas;
 }
-
 add_filter( 'algolia_index_replicas', 'my_products_index_replicas', 10, 2 );
 ```
 
 Note that you could also have used the second form of the filter to directly scope the replicas to a given index:
 
-```
+```php
 <?php
 
 /**
@@ -78,7 +77,7 @@ When using Algolia in the backend, you can use 2 hooks to customize the replica 
 
 This example will register a custom replica to allow listing of searchable posts by date from oldest to newest:
 
-```
+```php
 <?php
 
 /**
@@ -105,38 +104,42 @@ You should now have a newly created replica index which you can see in the Algol
 
 You now need to use filters to correctly target the new replica:
 
-```
+```php
 <?php
 
-add_filter( 'algolia_search_order_by', function() {
-   return 'post_date';
-} );
+function my_search_order_by() {
+    return 'post_date';
+}
+add_filter( 'algolia_search_order_by', 'my_search_order_by' );
 
-add_filter( 'algolia_search_order', function() {
+function my_search_order() {
     return 'asc';
-} );
+}
+add_filter( 'algolia_search_order', 'my_search_order' );
 ```
 
 Your search page should now return results from oldest to newest.
 
 You could also dynamically switch ordering based on a `$_GET` parameter:
 
-```
+```php
 <?php
 
-add_filter( 'algolia_search_order_by', function( $attribute_name ) {
+function my_search_order_by_with_query_parameter( $attribute_name ) {
     if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'date-asc' ) {
         return 'post_date';
     }
 
-   return $attribute_name;
-} );
+    return $attribute_name;
+}
+add_filter( 'algolia_search_order_by', 'my_search_order_by_with_query_parameter' );
 
-add_filter( 'algolia_search_order', function( $order ) {
+function my_search_order_with_query_parameter( $order ) {
     if ( isset( $_GET['orderby'] ) && $_GET['orderby'] === 'date-asc' ) {
         return 'asc';
     }
 
     return $order;
-} );
+}
+add_filter( 'algolia_search_order', 'my_search_order_with_query_parameter' );
 ```
