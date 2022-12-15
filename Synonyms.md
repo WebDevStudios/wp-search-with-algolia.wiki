@@ -4,7 +4,7 @@ How to leverage the Algolia synonyms feature.
 
 The plugin supports the synonym feature of Algolia.
 
-To learn how synonyms work, please read Algolia's official synonyms documentation at https://www.algolia.com/doc/relevance/synonyms.
+To learn how synonyms work, please read Algolia's official synonyms documentation at https://www.algolia.com/doc/guides/managing-results/optimize-search-results/adding-synonyms/.
 
 ## Push Your Own Synonyms
 
@@ -50,7 +50,6 @@ function custom_posts_page_index_synonyms( array $synonyms ) {
 
     return $synonyms;
 }
-
 add_filter( 'algolia_posts_page_index_synonyms', 'custom_posts_page_index_synonyms' );
 ```
 
