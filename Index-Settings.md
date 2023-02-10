@@ -10,10 +10,6 @@ This plugin automatically configures each index with some default settings. You 
 
 ---
 
-**Every time an index is re-indexed, the settings will be pushed and override existing ones. This means that you should not edit your settings directly in the Algolia Dashboard. Instead, you should use `filters`  to hook into this plugin and alter the settings.**
-
----
-
 ## Settings Anatomy
 
 Before telling you about the default settings per content type and how to customize them, let's go through an overview of a few parameters.
