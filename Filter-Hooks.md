@@ -115,3 +115,4 @@ Here is the list of all available Filters.
 | algolia\_ua\_integration\_name                               | string $value Name to use for the integration user agent                                                      |
 | algolia\_ua\_integration\_version                            | string $value Version use for the integration user agent                                                      |
 | algolia\_watch\_post\_meta\_keys                             | array $keys, int $object\_id. Array of post meta keys to watch for changes on to trigger update               |
+| algolia\_non\_theme\_location                                | null $value, string $file Custom server path to load a template file from. Second parameter is the template file being requested.
