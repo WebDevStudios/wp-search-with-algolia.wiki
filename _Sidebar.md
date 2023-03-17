@@ -1,7 +1,7 @@
 ### Getting Started
 > [Installation](WP-Search-with-Algolia-plugin-Installation)  
-[Getting Started](Getting-Started)
-[I'm trying to...](Im-Trying-To)
+[Getting Started](Getting-Started)  
+[I'm trying to](Im-Trying-To)
 
 ### Indexing
 > [Schemas](Index-Schemas)  
