@@ -1,4 +1,10 @@
-# I'm trying to...
+- [Customize Autocomplete](#customize-autocomplete)
+- [Customize InstantSearch](#customize-instantsearch)
+- [Customize content being indexed](#customize-content-being-indexed)
+  * [Add custom meta data to my indexed post objects.](#add-custom-meta-data-to-my-indexed-post-objects)
+  * [Restricting post types from being indexed](#restricting-post-types-from-being-indexed)
+    + [Autocomplete](#autocomplete)
+    + [Instantsearch](#instantsearch)
 
 ## Customize Autocomplete
 
