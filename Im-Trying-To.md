@@ -28,13 +28,50 @@ Searchable/Instantsearch:
 Autocomplete:
 `algolia_should_index_post`
 
+```php
+function wds_algolia_filter_post( $should_index, WP_Post $post )
+{
+    if ( 1 === $post->ID ) {
+        return false;
+    }
+
+    return $should_index;
+}
+add_filter( 'algolia_should_index_searchable_post', 'wds_algolia_filter_post', 10, 2 );
+add_filter( 'algolia_should_index_post', 'wds_algolia_filter_post', 10, 2 );
+```
+
 #### Terms
 
 `algolia_should_index_term`
 
+```php
+function wds_algolia_filter_term( $should_index, WP_Term $term )
+{
+    if ( 1 === $term->term_id ) {
+        return false;
+    }
+
+    return $should_index;
+}
+add_filter( 'algolia_should_index_term', 'wds_algolia_filter_term', 10, 2 );
+```
+
 #### Users
 
 `algolia_should_index_user`
+
+```php
+function wds_algolia_filter_user( $should_index, WP_Term $user )
+{
+    if ( 1 === $user->ID ) {
+        return false;
+    }
+
+    return $should_index;
+}
+add_filter( 'algolia_should_index_user', 'wds_algolia_filter_user', 10, 2 );
+```
 
 ### Add custom meta data to my indexed post objects.
 
@@ -44,13 +81,24 @@ Even though [Advanced Custom Fields](Advanced-Custom-Fields) is specific to Adva
 
 #### Autocomplete
 
-Make use of `algolia_excluded_post_types` filter to exclude specific post types. See example filter callback at [Filter Hooks](Filter-Hooks#filter-example)
+Make use of `algolia_excluded_post_types` filter to exclude specific post types.
+
+```php
+<?php
+function wds_algolia_exclude_custom_post_type( array $exclude ) {
+    $exclude[] = 'movie';
+
+    return $exclude;
+}
+add_filter( 'algolia_excluded_post_types', 'wds_algolia_exclude_custom_post_type' );
+```
 
 #### Instantsearch
 
 You will need to intercept the found searchable post types and remove them from an array, instead of pushing the post type into an array. This is reverse from the available filter for Autocomplete.
 
-```
+```php
+<?php
 function wds_algolia_exclude_searchable_post_types( $searchable_post_types ) {
 	$remove = [ 'movie', 'tv_show' ];
 	foreach( $searchable_post_types as $key => $type ) {
