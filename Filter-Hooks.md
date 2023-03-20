@@ -99,7 +99,7 @@ Here is the list of all available Filters.
 | algolia\_searchable\_post\_types                             | array $post\\_types                                                                                           |
 | algolia\_native\_search\_index\_id                           | string $index\\_id                                                                                            |
 | algolia\_should\_require\_search\_client                     | bool $bool, (default: true, loads the included Algolia search client library)                                 |
-| algolia\_changes\_watchers                                   | array $watchers (default: Post, Term, User watchers)                                                          |
+| algolia\_changes\_watchers                                   | array $watchers (default: Post, Term, User watchers), array $indices                                          |
 | algolia\_clear\_index\_if\_existing                          | bool $bool (default: true)                                                                                    |
 | algolia\_get\_post\_object\_id                               | string $value Post ID concatenated with the index of the split post record. Separated by dash                 |
 | algolia\_http\_client\_options                               | array $options Array of HttpClientInterface options                                                           |
