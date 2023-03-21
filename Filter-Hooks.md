@@ -51,7 +51,7 @@ Here is the list of all available Filters.
 | algolia\_autocomplete\_config                                | $config                                                                                                       |
 | algolia\_autocomplete\_input\_selector                       | string $input\_selector, defaults to "input[name='s']:not('.no-autocomplete')"                                |
 | algolia\_excluded\_post\_types                               | array $exclude, defaults to array( 'nav\_menu\_item', revision' )                                             |
-| algolia\_excluded\_taxonomies                                | array $exclude, defaults to array( 'nav_menu', link_category', 'post\_format' )                               |
+| algolia\_excluded\_taxonomies                                | array $exclude, defaults to array( 'nav_menu', link_category', 'post\_format', 'wp_theme', wp_template_part_area )                               |
 | algolia\_should\_index\_searchable\_post                     | bool $should\_index, WP\_Post $post                                                                           |
 | algolia\_searchable\_post\_{$post\_type}\_shared\_attributes | array $shared\_attributes, WP\_Post $post                                                                     |
 | algolia\_searchable\_posts\_index\_settings                  | array $settings                                                                                               |
