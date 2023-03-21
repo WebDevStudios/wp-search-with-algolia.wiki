@@ -81,11 +81,11 @@ add_filter( 'algolia_should_index_user', 'wds_algolia_filter_user', 10, 2 );
 
 Even though [Advanced Custom Fields](Advanced-Custom-Fields) is specific to Advanced Custom Fields, the code is largely the same even if you're not using ACF. You would need to change the examples from using `get_field()` to `get_post_meta()`.
 
-### Restricting specific post types from being indexed
+### Restricting specific content types from being indexed
 
 #### Autocomplete
 
-Make use of `algolia_excluded_post_types` filter to exclude specific post types.
+Make use of `algolia_excluded_post_types` and `algolia_excluded_taxonomies` filters to exclude specific content types. This will remove them from the Autocomplete settings page.
 
 ```php
 <?php
@@ -95,6 +95,16 @@ function wds_algolia_exclude_custom_post_type( array $exclude ) {
     return $exclude;
 }
 add_filter( 'algolia_excluded_post_types', 'wds_algolia_exclude_custom_post_type' );
+```
+
+```php
+<?php
+function wds_algolia_exclude_custom_taxonomies( array $exclude ) {
+    $exclude[] = 'genre';
+
+    return $exclude;
+}
+add_filter( 'algolia_excluded_taxonomies', 'wds_algolia_exclude_custom_taxonomies' );
 ```
 
 #### Instantsearch
