@@ -6,6 +6,7 @@
     + [Terms](#terms)
     + [Users](#users)
   * [Add custom meta data to my indexed post objects.](#add-custom-meta-data-to-my-indexed-post-objects)
+  * [Add extra image sizes to indexed post objects](#add-extra-image-sizes-to-indexed-post-objects)
   * [Restricting post types from being indexed](#restricting-post-types-from-being-indexed)
     + [Autocomplete](#autocomplete)
     + [Instantsearch](#instantsearch)
