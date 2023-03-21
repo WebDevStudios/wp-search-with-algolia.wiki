@@ -81,6 +81,21 @@ add_filter( 'algolia_should_index_user', 'wds_algolia_filter_user', 10, 2 );
 
 Even though [Advanced Custom Fields](Advanced-Custom-Fields) is specific to Advanced Custom Fields, the code is largely the same even if you're not using ACF. You would need to change the examples from using `get_field()` to `get_post_meta()`.
 
+### Add extra image sizes to indexed post objects
+
+By default WP Search with Algolia only indexes the `thumbnail` image size, but if you want to have more added, you can make use of the following filter.
+
+```php
+<?php
+function wds_algolia_index_more_image_sizes( array $sizes ) {
+    $sizes[] = 'medium_large';
+    $sizes[] = 'large';
+
+    return $sizes;
+}
+add_filter( 'algolia_post_images_sizes', 'wds_algolia_index_more_image_sizes' );
+```
+
 ### Restricting specific content types from being indexed
 
 #### Autocomplete
