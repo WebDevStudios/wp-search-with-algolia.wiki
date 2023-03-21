@@ -1,5 +1,7 @@
 - [Customize Autocomplete](#customize-autocomplete)
+  * [Customize Autocomplete](#customize-autocomplete)
 - [Customize InstantSearch](#customize-instantsearch)
+  * [Customize InstantSeaerch](#customize-instantsearch)
 - [Customize content being indexed](#customize-content-being-indexed)
   * [Control whether content should be indexed on a per-item basis](#control-whether-content-should-be-indexed-on-a-per-item-basis)
     + [Posts](#posts)
