@@ -115,6 +115,8 @@ Here is the list of all available Filters.
 | algolia\_ua\_integration\_name                               | string $value Name to use for the integration user agent                                                      |
 | algolia\_ua\_integration\_version                            | string $value Version use for the integration user agent                                                      |
 | algolia\_watch\_post\_meta\_keys                             | array $keys, int $object\_id. Array of post meta keys to watch for changes on to trigger update               |
+| algolia\_watch\_term\_meta\_keys                             | array $keys, int, $object_id, Array of term meta keys to watch for changes on to trigger update
+| algolia\_watch\_user\_meta\_keys                             | array $keys, int, $object_id, Array of user meta keys to watch for changes on to trigger update
 | algolia\_non\_theme\_location                                | null $value, string $file Custom server path to load a template file from. Second parameter is the template file being requested.
 
 `algolia_non_theme_location` is available in version 2.5.0 and later.
