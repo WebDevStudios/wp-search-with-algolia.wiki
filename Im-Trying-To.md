@@ -12,7 +12,11 @@
 
 ## Customize Autocomplete
 
+[Customizing the Autocomplete template file](Customize-the-Autocomplete-dropdown)
+
 ## Customize InstantSearch
+
+[Customizing the Instantsearch template file](Customize-your-search-page)
 
 ## Customize content being indexed
 
