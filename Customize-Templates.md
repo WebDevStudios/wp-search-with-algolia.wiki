@@ -33,6 +33,12 @@ All of these will still search relative to your active theme location.
 
 ---
 
+### Custom location outside of theme folder
+
+> Valid for version 2.5.0+
+
+If you would like to bundle template files in a location away from your active theme, you can make use of the `algolia_custom_template_location` filter. The filter passes a null value and the name of the file being requested. To provide a file away from the theme folder, return the server path, including the filename. Return a null value back to have WP Search with Algolia continue with the locations above and the theme folder.
+
 ## Customize templates folder name
 
 The plugin provides a filter called `algolia_templates_path` which allows you to customize the name of the folder where the plugin will look for templates.
