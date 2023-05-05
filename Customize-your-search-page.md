@@ -12,7 +12,7 @@ Learn how to customize the WordPress search page.
 
 The instant search results page is powered by **instantsearch.js**, a JavaScript library that eases the process of building rich search experiences.
 
-Please checkout the [official documentation of the instantsearch.js website](https://community.algolia.com/instantsearch.js/). Also take a look at some examples of [what can be achieved with instantsearch.js](https://community.algolia.com/instantsearch.js/v1/examples/).
+Please checkout the [official documentation of the instantsearch.js website](https://www.algolia.com/doc/guides/building-search-ui/what-is-instantsearch/js/). Also take a look at some examples of [what can be achieved with instantsearch.js](https://www.algolia.com/doc/guides/building-search-ui/resources/demos/js/).
 
 The Instantsearch feature will do its search on the **Searchable posts** index. If you don't have that index flagged for indexing, you will be invited to index it with a notice on every page of the WordPress admin.
 
@@ -103,7 +103,7 @@ Each matching **Searchable Post** will be rendered with a default hit template. 
 
 ## Adding an extra search widget
 
-To add an extra search widget, it is best is to follow the [official documentation of instantsearch.js](https://community.algolia.com/instantsearch.js/) and instantiate the widget in the `algolia/instantsearch.php` file, just before the `Search.start()` call.
+To add an extra search widget, it is best is to follow the [official documentation of instantsearch.js](https://www.algolia.com/doc/guides/building-search-ui/what-is-instantsearch/js/) and instantiate the widget in the `algolia/instantsearch.php` file, just before the `Search.start()` call.
 
 ```js
 // new widgets
