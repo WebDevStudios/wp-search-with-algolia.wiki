@@ -81,7 +81,7 @@ If you experience issues with this option, try the `Use Algolia with Instantsear
 
 ### Use Algolia with Instantsearch.js
 
-With this option, the native WordPress search page will be powered by the lightning fast [Algolia instantsearch.js](https://community.algolia.com/instantsearch.js/).
+With this option, the native WordPress search page will be powered by the lightning fast [Algolia instantsearch.js](https://www.algolia.com/doc/guides/building-search-ui/what-is-instantsearch/js/).
 
 It replaces your standard search results page with an instant search experience. 
 Instantsearch.js will use the `searchable_posts` index.
