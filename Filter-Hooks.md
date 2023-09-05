@@ -92,7 +92,7 @@ Here is the list of all available Filters.
 | algolia\_search\_order\_by                                   | string $attribute\\_name                                                                                      |
 | algolia\_search\_order                                       | string $order                                                                                                 |
 | algolia\_should\_override\_search\_with\_instantsearch       | bool $bool (default: depending on configuration)                                                              |
-| algolia\_post\_image\_sizes                                  | array $sizes (default: only the 'thumbnail' size)                                                             |
+| algolia\_post\_images\_sizes                                 | array $sizes (default: only the 'thumbnail' size)                                                             |
 | algolia\_get\_post\_images                                   | array $images (default: only the info about the 'thumbnail' size)                                             |
 | algolia\_get\_synced\_indices\_ids                           | array $ids                                                                                                    |
 | algolia\_strip\_patterns                                     | array $noise\\_patterns (default: regular expressions to strip comments, cdata, script, style, code, and pre) |
