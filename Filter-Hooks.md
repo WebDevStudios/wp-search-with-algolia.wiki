@@ -60,6 +60,7 @@ Here is the list of all available Filters.
 | algolia\_searchable\_posts\_index\_synonyms                  | array $synonyms                                                                                               |
 | algolia\_should\_force\_settings\_update                     | bool $should\_force\_update (default: false), string $index\_id                                               |
 | algolia\_should\_index\_post                                 | bool $should\_index, WP\_Post $post                                                                           |
+| algolia\_should\_wait\_on\_delete\_item                      | bool $value, WP\_Post $post, array $records                                                                   |
 | algolia\_post\_shared\_attributes                            | array $shared\_attributes, WP\_Post $post                                                                     |
 | algolia\_post\_{$post\_type}\_shared\_attributes             | array $shared\_attributes, WP\_Post $post                                                                     |
 | algolia\_post\_content                                       | string $content                                                                                               |
