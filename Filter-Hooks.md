@@ -84,21 +84,21 @@ Here is the list of all available Filters.
 | algolia\_index\_replicas                                     | array $replicas, Algolia\_Index $index                                                                        |
 | algolia\_{$index\_id}\_index\_replicas                       | array $replicas, Algolia\_Index $index                                                                        |
 | algolia\_config                                              | array $config                                                                                                 |
-| algolia\_indexing\_batch\_size                               | int $batch\\_size (default: 100)                                                                              |
-| algolia\_{$index\_id}\_indexing\_batch\_size                 | int $batch\\_size                                                                                             |
+| algolia\_indexing\_batch\_size                               | int $batch\_size (default: 100)                                                                              |
+| algolia\_{$index\_id}\_indexing\_batch\_size                 | int $batch\_size                                                                                             |
 | algolia\_templates\_path                                     | string $path (default: 'algolia/')                                                                            |
 | algolia\_template\_locations                                 | array $locations                                                                                              |
 | algolia\_default\_template                                   | string $template, string $file                                                                                |
 | algolia\_search\_params                                      | array $params                                                                                                 |
-| algolia\_search\_order\_by                                   | string $attribute\\_name                                                                                      |
+| algolia\_search\_order\_by                                   | string $attribute\_name                                                                                      |
 | algolia\_search\_order                                       | string $order                                                                                                 |
 | algolia\_should\_override\_search\_with\_instantsearch       | bool $bool (default: depending on configuration)                                                              |
 | algolia\_post\_images\_sizes                                 | array $sizes (default: only the 'thumbnail' size)                                                             |
 | algolia\_get\_post\_images                                   | array $images (default: only the info about the 'thumbnail' size)                                             |
 | algolia\_get\_synced\_indices\_ids                           | array $ids                                                                                                    |
-| algolia\_strip\_patterns                                     | array $noise\\_patterns (default: regular expressions to strip comments, cdata, script, style, code, and pre) |
-| algolia\_searchable\_post\_types                             | array $post\\_types                                                                                           |
-| algolia\_native\_search\_index\_id                           | string $index\\_id                                                                                            |
+| algolia\_strip\_patterns                                     | array $noise\_patterns (default: regular expressions to strip comments, cdata, script, style, code, and pre) |
+| algolia\_searchable\_post\_types                             | array $post\_types                                                                                           |
+| algolia\_native\_search\_index\_id                           | string $index\_id                                                                                            |
 | algolia\_should\_require\_search\_client                     | bool $bool, (default: true, loads the included Algolia search client library)                                 |
 | algolia\_changes\_watchers                                   | array $watchers (default: Post, Term, User watchers), array $indices                                          |
 | algolia\_clear\_index\_if\_existing                          | bool $bool (default: true)                                                                                    |
