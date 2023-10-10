@@ -16,13 +16,15 @@ To setup WP-CLI, please read its [official documentation](https://wp-cli.org/#in
 
 ---
 
-## Command: algolia reindex [<indexName>] [--clear] [--all]
+## Command: algolia reindex [`<indexName>`] [--clear] [--all]
 
 The following command will re-index all items belonging to a given index.
 
 If the `--all` parameter is passed, all enabled indices will be re-indexed.
 
 If the `--clear` parameter is passed, all existing records will be cleared prior to pushing new records. Also works in combination with the `--all` parameter.
+
+> Note, you don't need to include the prefix setting value.
 
 ```bash
 # Reindex content for the `posts_post` index...
