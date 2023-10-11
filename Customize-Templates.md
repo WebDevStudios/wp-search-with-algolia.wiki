@@ -2,12 +2,12 @@ Add custom templates for WP Search with Algolia into your theme.
 
 ## Introduction
 
-The WP Search with Algolia plugin provides users with a default look & feel for the 2 main features of the plugin which are the autocomplete drop-down and the instant search page. However, as a theme author you might want to customize the appearance of the search experiences so that they fit into your theme.
+The WP Search with Algolia plugin provides users with a default look & feel for the 2 main features of the plugin which are the Autocomplete drop-down and the Instantsearch powered search page. However, as a theme author you might want to customize the appearance of the search experiences so that they fit into your theme.
 
 To do so, you can add template files to your theme as explained in:
 
-* [The customization of the autocomplete dropdown](Customize-the-Autocomplete-dropdown)
-* [The customization of the instant search page](Customize-your-search-page)
+* [Customization of the Autocomplete dropdown](Customize-the-Autocomplete-dropdown)
+* [Customization of the Instantsearch page](Customize-your-search-page)
 
 ---
 
@@ -15,7 +15,7 @@ To do so, you can add template files to your theme as explained in:
 
 ---
 
-## Default location of template files
+## Default location of template files via theme folder
 
 By default, the plugin will look for the template files in your theme in different locations by order of priority:
 
@@ -31,15 +31,7 @@ All of these will still search relative to your active theme location.
 
 **The first matching template found will be used. Even if you defined a custom directory as is explained in the next section, if a template is found in `wp-content/themes/yourtheme/algolia/*`, then the later template would be used.**
 
----
-
-### Custom location outside of theme folder
-
-> Valid for version 2.5.0+
-
-If you would like to bundle template files in a location away from your active theme, you can make use of the `algolia_custom_template_location` filter. The filter passes a null value and the name of the file being requested. To provide a file away from the theme folder, return the server path, including the filename. Return a null value back to have WP Search with Algolia continue with the locations above and the theme folder.
-
-## Customize templates folder name
+### Customize templates folder name
 
 The plugin provides a filter called `algolia_templates_path` which allows you to customize the name of the folder where the plugin will look for templates.
 
@@ -69,11 +61,11 @@ The plugin will try to load:
 
 ---
 
-**If one of the template is not present in the folder, it will fallback to the template shipped with the plugin only for that one, still loading your custom version for the other.**
+**If one of the template is not present in the folder, it will fallback to the template shipped with the plugin only for that omitted template, still loading your custom version for the other.**
 
 ---
 
-## Customize template names and location
+### Customize template names and location
 
 In the previous section you learned how to customize the folder where the plugin will try to load the templates from.
 
@@ -114,3 +106,9 @@ add_filter( 'algolia_template_locations', 'my_algolia_template_locations', 10, 2
 **Please note that templates found in the templates directory we customized in the previous section will always take preceedence.**
 
 ---
+
+## Custom location outside of theme folder
+
+> Valid for version 2.5.0+
+
+If you would like to bundle template files in a location away from your active theme, you can make use of the `algolia_custom_template_location` filter. The filter passes a null value and the name of the file being requested. To provide a file away from the theme folder, return the server path, including the filename. Return a null value back to have WP Search with Algolia continue with the locations above and the theme folder.
