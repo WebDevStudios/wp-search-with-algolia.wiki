@@ -93,7 +93,10 @@ search.addWidgets([
 	}),
 
 	instantsearch.widgets.configure({
-		filters: 'wpml.locale:' + current_locale
+    facetingAfterDistinct: true,
+    highlightPreTag: '__ais-highlight__',
+    highlightPostTag: '__/ais-highlight__',
+    filters: 'wpml.locale:' + current_locale // This is the line we added.
 	})
 ]);
 ```

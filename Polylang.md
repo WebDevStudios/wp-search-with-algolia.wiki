@@ -71,14 +71,19 @@ var search = instantsearch({
   urlSync: {
     mapping: {'q': 's'},
     trackedParameters: ['query']
-  },
-  searchParameters: {
+  }
+});
+
+search.addWidgets([
+  // Other widgets already set.
+
+  instantsearch.widgets.configure({
     facetingAfterDistinct: true,
     highlightPreTag: '__ais-highlight__',
     highlightPostTag: '__/ais-highlight__',
-    filters: 'locale:"' + current_locale + '"', // This is the line we added.
-  }
-});
+    filters: 'locale:"' + current_locale + '"'. // This is the line we added.
+  })
+]);
 ```
 
 Now your results on the dedicated search page should be properly filtered.
