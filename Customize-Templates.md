@@ -112,3 +112,32 @@ add_filter( 'algolia_template_locations', 'my_algolia_template_locations', 10, 2
 > Valid for version 2.5.0+
 
 If you would like to bundle template files in a location away from your active theme, you can make use of the `algolia_custom_template_location` filter. The filter passes a null value and the name of the file being requested. To provide a file away from the theme folder, return the server path, including the filename. Return a null value back to have WP Search with Algolia continue with the locations above and the theme folder.
+
+Imagine you're wanting to have the customized template files as part of a custom plugin that's not tied to the theme. You could load them similar to the code below. This is assumed to be in the root directory for the plugin, and in the main plugin file.
+
+
+```php
+if ( ! defined( 'ALGOLIA_MY_PATH' ) ) {
+    define(
+        'ALGOLIA_MY_PATH',
+        __DIR__ . '/'
+    );
+}
+
+if ( ! defined( 'ALGOLIA_MY_PATH_TEMPLATE_PATH' ) ) {
+    define(
+        'ALGOLIA_MY_PATH_TEMPLATE_PATH',
+        ALGOLIA_MY_PATH . 'templates/'
+    );
+}
+
+function load_autocomplete_template( $location, $file ) {
+    if ( ! in_array( $file, [ 'autocomplete.php', 'instantsearch.php' ] ) ) {
+        return $location;
+    }
+
+    return ALGOLIA_MY_PATH_TEMPLATE_PATH . $file;
+}
+add_filter( 'algolia_custom_template_location', 'load_autocomplete_template', 11, 2 );
+
+```
