@@ -6,7 +6,7 @@ Customize your drop-down menu that appears underneath every search bar of your W
 
 ---
 
-**Reminder**: This document is current for Autocomplete version 0.38.0 and earlier, as of December 2022.
+**Reminder**: This document is current for Autocomplete version 0.38.0 and earlier, as of October 2023.
 
 ---
 
@@ -14,9 +14,9 @@ Customize your drop-down menu that appears underneath every search bar of your W
 
 *The autocomplete experience can be enabled in the **Autocomplete** section of the plugin.*
 
-The autocomplete dropdown menu is powered by **autocomplete.js**, a JavaScript library that eases the process of building rich dropdown menus.
+The autocomplete dropdown menu is powered by **[autocomplete.js](https://github.com/algolia/autocomplete/tree/v0.38.0)**, a JavaScript library that eases the process of building rich dropdown menus. It is maintained and developed by Algolia.
 
-Please look at the [github repository of the autocomplete.js library](https://github.com/algolia/autocomplete) for more details.
+Please look at the [github repository of the autocomplete.js library](https://github.com/algolia/autocomplete/tree/v0.38.0) for more details.
 
 ---
 
@@ -30,9 +30,13 @@ To start customizing your dropdown menu, copy/paste the `wp-content/plugins/algo
 
 You can then edit the `algolia/autocomplete.php` file to customize the autocomplete dropdown menu (suggestions, header, footer) templates & associated JavaScript code.
 
+> If you have [customized the template locations](https://github.com/WebDevStudios/wp-search-with-algolia/wiki/Customize-Templates), place the `autocomplete.php` template file in the appropriate location.
+
+The rest if this page will assume default `themes/mytheme/algolia` template location.
+
 ---
 
-**All autocomplete.js templates use underscore templating. Learn more in the [complete underscore templates documentation](https://2ality.com/2012/06/underscore-templates.html).**
+**All autocomplete.js templates use underscore and Mustache-like templating. Learn more in the [complete underscore templates documentation](https://2ality.com/2012/06/underscore-templates.html)** and **[wp.template](https://codex.wordpress.org/Javascript_Reference/wp.template)**.
 
 ---
 
@@ -88,6 +92,12 @@ This is the template used for **Users**.
 </script>
 ```
 
+### Understanding the syntax
+
+Each of these templates is going to be used for a single record shown in the Autocomplete dropdown. Everything between the `<script>` and `</script>` tag is considered the template.
+
+In each, `data` represents a javascript object for a single record, and each property is a property that can be seen in the index via your [algolia.com](https://algolia.com) dashboard.
+
 ## Edit the source headers
 
 Each autocomplete.js source will have an associated header displayed before the suggestions. To configure it, edit the `algolia/autocomplete.php` file and locate the `tmpl-autocomplete-header` template:
@@ -100,6 +110,8 @@ Each autocomplete.js source will have an associated header displayed before the 
   </div>
 </script>
 ```
+
+The label should be coming from the "Label" column on the Autocomplete settings page.
 
 ## Edit the dropdown menu footer
 
