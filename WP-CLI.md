@@ -16,13 +16,15 @@ To setup WP-CLI, please read its [official documentation](https://wp-cli.org/#in
 
 ---
 
-## Command: algolia reindex [`<indexName>`] [--clear] [--all]
+## Command: algolia reindex [`<indexName>`] [--clear] [--all] [--from_batch=#]
 
 The following command will re-index all items belonging to a given index.
 
 If the `--all` parameter is passed, all enabled indices will be re-indexed.
 
 If the `--clear` parameter is passed, all existing records will be cleared prior to pushing new records. Also works in combination with the `--all` parameter.
+
+If the `--from_batch` parameter is passed with a number, it will start indexing at that specific batch.
 
 > Note, you don't need to include the prefix setting value.
 
@@ -33,4 +35,6 @@ wp algolia reindex posts_post
 wp algolia reindex --all
 # Reindex content for all enabled indices, clear existing records first...
 wp algolia reindex --clear --all
+# Reindex content starting from the 5th batch...
+wp algolia reindex --from_batch=5
 ```
