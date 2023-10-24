@@ -92,6 +92,7 @@ Here is the list of all available Filters.
 | algolia\_search\_order\_by                                   | string $attribute\_name                                                                                      |
 | algolia\_search\_order                                       | string $order                                                                                                 |
 | algolia\_should\_override\_search\_with\_instantsearch       | bool $bool (default: depending on configuration)                                                              |
+| algolia\_should\_override\_autocomplete                      | bool $enabled (default: depending on configuration)                                                           |
 | algolia\_post\_images\_sizes                                 | array $sizes (default: only the 'thumbnail' size)                                                             |
 | algolia\_get\_post\_images                                   | array $images (default: only the info about the 'thumbnail' size)                                             |
 | algolia\_get\_synced\_indices\_ids                           | array $ids                                                                                                    |
@@ -105,6 +106,7 @@ Here is the list of all available Filters.
 | algolia\_http\_client\_options                               | array $options Array of HttpClientInterface options                                                           |
 | algolia\_indices                                             | array $indices Array of available indices to load                                                             |
 | algolia\_load\_scripts\_in\_footer                           | bool $value Filters whether or not to load javascript assets in the footer. (default: true)                   |
+| algolia\_update\_records                                     | array $records Array of records to be reindexed, $page Current page being reindexed. $value Current ID        |
 | algolia\_re\_index\_records                                  | array $records Array of records to be re-indexed                                                              |
 | algolia\_search\_highlighting\_enable\_bundled\_styles       | bool $value Whether or not to output hightlight styles. (default: true)                                       |
 | algolia\_search\_highlighting\_enabled                       | bool $value Whether or not highlight is enabled. (default: true)                                              |
