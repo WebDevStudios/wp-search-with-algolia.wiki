@@ -27,15 +27,17 @@ In this example, an array representation of the post that has been re-indexed wo
 
 Here is the list of all available Actions.
 
-| Action Name                                              | Params                        |
-|----------------------------------------------------------|-------------------------------|
-| algolia_re_indexed_items                                 | string $index_id              |
-| algolia_de_indexed_items                                 | string $index_id              |
-| algolia_autocomplete_scripts                             | *none*                        |
-| algolia_instantsearch_scripts                            | *none*                        |
-| algolia_before_get_records                               | mixed $item                   |
-| algolia_after_get_records                                | mixed $item                   |
-| algolia_posts_index_post_updated                         | WP_Post $post, array $records |
-| algolia_posts_index_post_{$post_type}_updated            | WP_Post $post, array $records |
-| algolia_searchable_posts_index_post_updated              | WP_Post $post, array $records |
-| algolia_searchable_posts_index_post_{$post_type}_updated | WP_Post $post, array $records |
+| Action Name                                                     | Params                        |
+|-----------------------------------------------------------------|-------------------------------|
+| algolia\_re\_indexed\_items                                     | string $index_id              |
+| algolia\_de\_indexed\_items                                     | string $index_id              |
+| algolia\_autocomplete\_scripts                                  | *none*                        |
+| algolia\_instantsearch\_scripts                                 | *none*                        |
+| algolia\_before\_get\_records                                   | mixed $item                   |
+| algolia\_after\_get\_records                                    | mixed $item                   |
+| algolia\_posts\_index\_post\_updated                            | WP_Post $post, array $records |
+| algolia\_posts\_index\_post\_{$post\_type}\_updated             | WP_Post $post, array $records |
+| algolia\_searchable\_posts\_index\_post\_updated                | WP_Post $post, array $records |
+| algolia\_searchable\_posts\_index\_post\_{$post\_type}\_updated | WP_Post $post, array $records |
+| algolia\_instantsearch\_after\_hit                              | none                          |
+| algolia\_autocomplete\_after\_hit                               | none                          |
