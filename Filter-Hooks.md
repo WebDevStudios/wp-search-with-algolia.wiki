@@ -74,6 +74,7 @@ Here is the list of all available Filters.
 | algolia\_term\_record                                        | array $record, WP\_Term/object$term                                                                           |
 | algolia\_term\_{$taxonomy}\_record                           | array $record, WP\_Term/object $term                                                                          |
 | algolia\_terms\_index\_settings                              | array $settings                                                                                               |
+| algolia\_terms\_{$taxonomy}\_index\_settings                 | array $settings                                                                                               |
 | algolia\_terms\_index\_synonyms                              | array $synonyms, string $taxonomy                                                                             |
 | algolia\_terms\_{$taxonomy}\_index\_synonyms                 | array $synonyms                                                                                               |
 | algolia\_should\_index\_user                                 | bool $should\_index, WP\_User $user                                                                           |
