@@ -29,6 +29,8 @@ By default, the following post types are disabled:
 
 For example, if you have a plugin that is introducing a custom content type, but it is meant to be used internally and you don't want to expose it for indexing.
 
+> Note, this filter is for the Autocomplete content type exclusion.
+
 ```php
 <?php
 function my_exclude_custom_post_type( array $exclude ) {
@@ -36,11 +38,24 @@ function my_exclude_custom_post_type( array $exclude ) {
 
     return $exclude;
 }
-
 add_filter( 'algolia_excluded_post_types', 'my_exclude_custom_post_type' );
 ```
 
 Your custom_post_type will no longer appear for indexing in the indexing screen. This will also disable tasks being generated for that content type.
+
+> For excluding a post type from Instantsearch and "Search Page" settings, use a variation of the following hook and function. With this hook, we've already fetched all the post types that have `exclude_from_search` set to false, so we need to remove instead of add.
+
+```php
+<?php
+function my_exclude_searchable_custom_post_type( array $post_types ) {
+    if ( array_key_exists( 'custom_post_type', $post_types ) ) {
+        unset( $post_types['custom_post_type'] );
+    }
+
+    return $post_types;
+}
+add_filter( 'algolia_searchable_post_types', 'my_exclude_searchable_custom_post_type' );
+```
 
 ## Filters Reference
 
