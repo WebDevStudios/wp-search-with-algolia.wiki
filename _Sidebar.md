@@ -30,7 +30,7 @@
 [Customize Autocomplete](Customize-the-Autocomplete-dropdown)  
 
 ### Debugging
-> [Logs](Logs)
+> [Logs](Logs)  
 [Timeouts](Timeouts)
 
 ### Other
