@@ -25,3 +25,24 @@ See [https://curl.se/libcurl/c/CURLOPT_TIMEOUT.html](https://curl.se/libcurl/c/C
 
 See [https://curl.haxx.se/libcurl/c/curl_easy_setopt.html](https://curl.haxx.se/libcurl/c/curl_easy_setopt.html) for a list of all available `curl_setopt()` arguments.
 
+## Adjust Algolia SearchClient configuration.
+
+> Available with WP Search with Algolia 2.8.0 or later.
+ 
+If you are finding that you are having timeout issues at the SearchClient level of indexing, you can adjust the timeout settings with the following filter.
+
+See [https://www.algolia.com/doc/api-reference/api-methods/configuring-timeouts/](https://www.algolia.com/doc/api-reference/api-methods/configuring-timeouts/) for more information.
+
+> All values returned with the be in seconds. Values will be cast to integers before being applied to a SearchClient config. All are optional
+
+```php
+<?php
+function wds_algolia_custom_searchclient_config( $config ) {
+	$config['connectTimeout'] = 5;  // default: 2
+	$config['readTimeout']    = 60; // default: 30
+	$config['writeTimeout']   = 60; // default: 30
+
+	return $config;
+}
+add_filter( 'algolia_custom_search_config', 'wds_algolia_custom_searchclient_config' );
+```
