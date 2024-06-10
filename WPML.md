@@ -48,7 +48,7 @@ add_action( 'wp_enqueue_scripts', 'enqueue_locale', 99 );
 
 ```
 
-**After you have implemented the above code, you need to re-index every index you are using from the "Algolia Search -> Autocomplete" page.**
+**After you have implemented the above code, you need to re-index every index you are using from the "Algolia Search -> Autocomplete" page or "Algolia Search -> Search Page" page.**
 
 **You also need to click the "Push Settings" button for every used index.**
 
