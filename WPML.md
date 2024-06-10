@@ -101,6 +101,22 @@ search.addWidgets([
 ]);
 ```
 
+If you are using Algolia with the native WordPress search template, you can get the filtering in place with the following.
+
+```php
+function algolia_filter_backend_search_params( $params ) {
+	$current_lang = apply_filters('wpml_current_language', NULL);
+
+	if ( ! $current_lang ) {
+		return $params;
+	}
+
+	$params['filters'][] = 'language:' . $current_lang;
+	return $params;
+}
+add_filter( 'algolia_search_params', 'algolia_filter_backend_search_params' );
+```
+
 Now your results on the dedicated search page should be properly filtered.
 
 For the autocomplete dropdown experience, you need to make a similar change.
