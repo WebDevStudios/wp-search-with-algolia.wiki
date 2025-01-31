@@ -62,6 +62,8 @@ To do so you first need to [copy the instantsearch.php template file in your own
 
 Once that is done, you need to filter on the `locale` facet. Add the `filters` line to your instantsearch initialization:
 
+**WP Search with Algolia version 1.8.x and earlier**
+
 ```js
 /* Instantiate instantsearch.js */
 var search = instantsearch({
@@ -86,6 +88,19 @@ search.addWidgets([
 ]);
 ```
 
+**WP Search with Algolia version 2.0.x and later**
+
+```js
+search.addWidgets([
+  // Other widgets already set.
+
+  instantsearch.widgets.configure({
+    hitsPerPage: 10,
+    filters: 'locale:"' + current_locale + '"'. // This is the line we added.
+  })
+]);
+```
+
 Now your results on the dedicated search page should be properly filtered.
 
 For the autocomplete dropdown, you need to make a similar change.
@@ -93,8 +108,24 @@ For the autocomplete dropdown, you need to make a similar change.
 First [copy the autocomplete.php file to your own theme](Customize-the-Autocomplete-dropdown), 
 and then do the following change to your file:
 
+**WP Search with Algolia version 1.8.x and earlier**
+
 ```js
 source: algoliaAutocomplete.sources.hits(client.initIndex(config['index_name']), {
+  hitsPerPage: config['max_suggestions'],
+  attributesToSnippet: [
+    'content:10'
+  ],
+  highlightPreTag: '__ais-highlight__',
+  highlightPostTag: '__/ais-highlight__',
+  filters: 'locale:"' + current_locale + '"', // This is the added line.
+}),
+```
+
+**WP Search with Algolia version 2.0.x and later**
+
+```js
+source: algoliaHitsSource( client.initIndex( config[ 'index_name' ] ), {
   hitsPerPage: config['max_suggestions'],
   attributesToSnippet: [
     'content:10'
