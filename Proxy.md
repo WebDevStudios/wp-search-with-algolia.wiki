@@ -1,5 +1,4 @@
 - [Adjust HttpClientInterface arguments](#adjust-httpclientinterface-arguments)
-- [Adjust Algolia SearchClient configuration](#adjust-algolia-searchclient-configuration)
 
 Adjust configuration settings to increase timeout threshold.
 
