@@ -7,7 +7,7 @@ Adjust configuration settings to increase timeout threshold.
 
 > Accurate as of WP Search with Algolia 2.7.x
 >
-> This documnetation a work in progress.
+> This documentation a work in progress.
 
 WP Search with Algolia makes use of the [HttpClientInterface](https://github.com/algolia/algoliasearch-client-php/blob/3.3.2/src/Http/HttpClientInterface.php) provided by Algolia's PHP client.
 
