@@ -32,6 +32,7 @@
 ### Debugging
 > [Logs](Logs)  
 [Timeouts](Timeouts)
+[Proxy](Proxy)
 
 ### Other
 > [Internationlization](Internationalization)  
