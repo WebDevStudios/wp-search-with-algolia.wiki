@@ -15,7 +15,7 @@ Before being able to filter on the locale, we need to ensure that:
 
 Copy paste the following directly in the `functions.php` file of your active theme.
 
-You can also create a new file like: `wp-content/plugins/mu-plugins/algolia-polylang.php`. This will automatically be picked up by WordPress and be run and has the benefit of not requiring you to change your theme files.
+You can also create a new file like: `wp-content/mu-plugins/algolia-polylang.php`. This will automatically be picked up by WordPress and be run and has the benefit of not requiring you to change your theme files.
 
 ```php
 <?php
