@@ -9,7 +9,7 @@ To use a constant, simply add a line to your `wp-config.php` file like so:
 ```
 <?php
 // [...]
-define( 'ALGOLIA_AUTO_PROCESS_QUEUE', false );
+define( 'ALGOLIA_HIDE_HELP_NOTICES', false );
 /* That's all, stop editing! Happy blogging. */
 // [...]
 ```
