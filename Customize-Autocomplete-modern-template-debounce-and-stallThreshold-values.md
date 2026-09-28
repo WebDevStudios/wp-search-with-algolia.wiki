@@ -1,4 +1,4 @@
-To customize the Algolia Autocomplete (search dropdown) debounce value, it is necessary to add some custom code to the search template. This page outlines the steps necessary to create a WordPress plugin to do this.
+To customize the Algolia Autocomplete (search dropdown) `debounce` and `stallThreshold` values, it is necessary to add some custom code to the search template. This page outlines the steps necessary to create a WordPress plugin to do this.
 
 **Note:** This is only applicable when using the Modern Autocomplete template (1.19.x). When using the Autocomplete Classic template (0.38.1) the steps outlined in this file are not necessary.
 
