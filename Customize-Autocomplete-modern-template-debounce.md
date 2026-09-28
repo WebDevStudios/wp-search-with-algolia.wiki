@@ -1,5 +1,7 @@
 To customize the Algolia Autocomplete (search dropdown) debounce value, it is necessary to add some custom code to the search template. This page outlines the steps necessary to create a WordPress plugin to do this.
 
+**Note:** This is only applicable when using the Modern Autocomplete template (1.19.x). When using the Autocomplete Classic template (0.38.1) the steps outlined in this file are not necessary.
+
 First, create a new folder in your site's plugins directory: `wp-search-with-algolia-modern-autocomplete-debounce`
 Next, create a plugin file in the above directory: `wp-search-with-algolia-modern-autocomplete-debounce.php`
 
@@ -23,6 +25,9 @@ add_filter( 'algolia_custom_template_location', function ( $location, $file ) {
 add_filter( 'algolia_config', function ( $config ) {
 	$debounce = Algolia_Plugin_Factory::create()->get_settings()->get_autocomplete_debounce(); // honors the admin setting + 'algolia_autocomplete_debounce' filter
 	$config['autocomplete']['debounce'] = (int) apply_filters( 'my_algolia_modern_debounce', $debounce );
+
+	// Time (ms) before a pending request is considered "stalled". Autocomplete's default is 300.
+	$config['autocomplete']['stall_threshold'] = (int) apply_filters( 'my_algolia_modern_stall_threshold', 300 );
 	return $config;
 } );
 
@@ -31,8 +36,9 @@ add_filter( 'algolia_config', function ( $config ) {
 Now, create a `templates` folder in your `wp-search-with-algolia-modern-autocomplete-debounce` directory.
 Copy the plugin's `templates/autocomplete-modern.php` into your plugin as-is. Then add a debounce helper and change `getSources()` in the `config` object (around the bottom of the file):
 
+Add near the top, after searchClient is defined:
 ```
-// Add near the top, after searchClient is defined:
+// START CUSTOM DEBOUNCE 1/2.
 function debouncePromise(fn, time) {
 	let timerId;
 	return function (...args) {
@@ -45,16 +51,25 @@ function debouncePromise(fn, time) {
 	};
 }
 const debouncedSources = debouncePromise((query) => get_sources(query), algolia.autocomplete.debounce || 0);
+
+// Optional: Uncomment the next two lines to confirm the debounce value being used.
+console.log('algolia.autocomplete.debounce');
+console.log(algolia.autocomplete.debounce);
+
+// Optional: Uncomment the next two lines to confirm the stall_threshold value being used.
+console.log('algolia.autocomplete.stall_threshold');
+console.log(algolia.autocomplete.stall_threshold);
+// END CUSTOM DEBOUNCE 1/2.
 ```
 
 Then in `config`:
 ```
-//
+stallThreshold: algolia.autocomplete.stall_threshold ?? 300,
 getSources({query}) {
-	if (!query) {
-		return []; // clear results right away when the input is empty
-	}
-	return debouncedSources(query);
+    if (!query) {
+        return [];
+    }
+    return debouncedSources(query);
 },
 ```
 
@@ -95,6 +110,10 @@ Here is a full example of the customized autocomplete-modern.php template as of 
 		// Optional: Uncomment the next two lines to confirm the debounce value being used.
 		// console.log('algolia.autocomplete.debounce');
 		// console.log(algolia.autocomplete.debounce);
+
+		// Optional: Uncomment the next two lines to confirm the stall_threshold value being used.
+		// console.log('algolia.autocomplete.stall_threshold');
+		// console.log(algolia.autocomplete.stall_threshold);
 		// END CUSTOM DEBOUNCE 1/2.
 
 		function get_sources(query) {
@@ -220,13 +239,15 @@ Here is a full example of the customized autocomplete-modern.php template as of 
 			openOnFocus: true,
 			debug      : algolia.debug,
 			insights   : algolia.insights_enabled,
+			// START CUSTOM DEBOUNCE 2/2.
+			stallThreshold: algolia.autocomplete.stall_threshold ?? 300,
 			getSources({query}) {
 				if (!query) {
 					return [];
 				}
-				// return get_sources(query); // Original value (no debounce).
-				return debouncedSources(query); // CUSTOM DEBOUNCE 2/2.
+				return debouncedSources(query);
 			},
+			// END CUSTOM DEBOUNCE 2/2.
 			onStateChange({state}) {
 				if (state.isOpen) {
 					let algoliaPoweredLink = document.querySelector('.algolia-powered-by-link');
@@ -243,6 +264,7 @@ Here is a full example of the customized autocomplete-modern.php template as of 
 		autocomplete(config);
 	});
 </script>
+
 ```
 
 Finally, activate the plugin. The modern Autocomplete template will now pull the debounce value from the settings supplied in WP Dashboard > Algolia Search > Autocomplete > Autocomplete Debounce. 
