@@ -28,6 +28,7 @@
 > [Customize Templates](Customize-Templates)  
 [Customize Search](Customize-your-search-page)  
 [Customize Autocomplete](Customize-the-Autocomplete-dropdown)  
+[Customize Autocomplete (Modern Template) debounce](Customize-Autocomplete-modern-template-debounce)  
 
 ### Debugging
 > [Logs](Logs)  
