@@ -29,6 +29,7 @@
 [Customize Search](Customize-your-search-page)  
 [Customize Autocomplete](Customize-the-Autocomplete-dropdown)  
 [Customize Autocomplete (Modern Template) debounce](Customize-Autocomplete-modern-template-debounce)  
+[Migrating InstantSearch Templates to Block Themes (FSE)](migrating-from-instantsearch-templates-to-block-themes)  
 
 ### Debugging
 > [Logs](Logs)  
