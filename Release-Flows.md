@@ -86,12 +86,3 @@
 | Backend | Integrations | WPBakery | [Refer](Testing-Instructions-for-Release-Flows#wpbakery) |  |
 | Backend | Integrations | W3 Total Cache | [Refer](Testing-Instructions-for-Release-Flows#w3-total-cache) |  |
 | Backend | Integrations | ClassicPress | [Refer](Testing-Instructions-for-Release-Flows#classicpress) |  |
-| Backend | Pro | Pro hides the free plugin's promotions | [Refer](Testing-Instructions-for-Release-Flows#pro-hides-the-free-plugins-promotions) |  |
-| Backend | Pro | Pro removes the free WooCommerce and SEO screens | [Refer](Testing-Instructions-for-Release-Flows#pro-removes-the-free-woocommerce-and-seo-screens) |  |
-| Backend | Pro | Re-indexing and pushing settings with Pro active | [Refer](Testing-Instructions-for-Release-Flows#re-indexing-and-pushing-settings-with-pro-active) |  |
-| Backend | Pro | Post sync with Pro active | [Refer](Testing-Instructions-for-Release-Flows#post-sync-with-pro-active) |  |
-| Backend | Pro | Child page URLs with Pro active | [Refer](Testing-Instructions-for-Release-Flows#child-page-urls-with-pro-active) |  |
-| Backend | Pro | Pro's index status on the edit screen | [Refer](Testing-Instructions-for-Release-Flows#pros-index-status-on-the-edit-screen) |  |
-| Frontend | Pro | Autocomplete with Pro active | [Refer](Testing-Instructions-for-Release-Flows#autocomplete-with-pro-active) |  |
-| Frontend | Pro | InstantSearch with Pro active | [Refer](Testing-Instructions-for-Release-Flows#instantsearch-with-pro-active) |  |
-| Frontend | Pro | Theme search template with Pro active | [Refer](Testing-Instructions-for-Release-Flows#theme-search-template-with-pro-active) |  |
