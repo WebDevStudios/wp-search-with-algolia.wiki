@@ -1,4 +1,4 @@
-## Contents
+## Release Areas
 
 - [Installation](#installation) (5)
 - [Upgrade](#upgrade) (1)
