@@ -1,3 +1,35 @@
+## Which flows to run
+
+| Release | Run |
+|---|---|
+| **Patch** (e.g. 3.0.1 → 3.0.2) | [Critical Flows](Critical-Flows) only |
+| **Minor** (e.g. 3.1.0) | [Critical Flows](Critical-Flows), then every [regression check](#regression-checks), then every flow in the areas the release changed |
+| **Major** (e.g. 4.0.0), or a new WordPress major | [Critical Flows](Critical-Flows), then every flow on this page |
+
+**Picking the changed areas:** read the release's changelog and pull requests, and run every flow in each **Flow Area** they touch. If you're not sure whether an area changed, include it.
+
+For a minor or major release, also run the Pro wiki's [Free Plugin with Pro Active](https://github.com/WebDevStudios/wp-search-with-algolia-pro/wiki/Release-Flows) flows.
+
+Copy the rows you're running into the release's QA ticket and fill in **Status**.
+
+### Regression checks
+
+Each of these covers a bug that already shipped. Run all 11 for every minor and major release.
+
+- [Upgrading from 2.x keeps settings and search working](Testing-Instructions-for-Release-Flows#upgrading-from-2x-keeps-settings-and-search-working) (Upgrade)
+- [Editors can't re-index or push settings](Testing-Instructions-for-Release-Flows#editors-cant-re-index-or-push-settings) (Security)
+- [Requests without a valid nonce are refused](Testing-Instructions-for-Release-Flows#requests-without-a-valid-nonce-are-refused) (Security)
+- [Editing a tag shared by a post and a page](Testing-Instructions-for-Release-Flows#editing-a-tag-shared-by-a-post-and-a-page) (Sync)
+- [InstantSearch on a block theme](Testing-Instructions-for-Release-Flows#instantsearch-on-a-block-theme) (Search)
+- [wp algolia reindex --all keeps existing records](Testing-Instructions-for-Release-Flows#wp-algolia-reindex---all-keeps-existing-records) (WP-CLI)
+- [Plugin notices only show on Algolia screens](Testing-Instructions-for-Release-Flows#plugin-notices-only-show-on-algolia-screens) (Admin)
+- [Site Health works with no keys](Testing-Instructions-for-Release-Flows#site-health-works-with-no-keys) (Admin)
+- [The Pro requirements check is accurate](Testing-Instructions-for-Release-Flows#the-pro-requirements-check-is-accurate) (Admin)
+- [Editing a variable product](Testing-Instructions-for-Release-Flows#editing-a-variable-product) (Integrations)
+- [ClassicPress](Testing-Instructions-for-Release-Flows#classicpress) (Integrations)
+
+## All release flows
+
 | User Type | Flow Area | Flow Name | Testing Instruction | Status |
 |---|---|---|---|---|
 | Backend | Installation | Fresh install and activation | [Refer](Testing-Instructions-for-Release-Flows#fresh-install-and-activation) |  |
