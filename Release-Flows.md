@@ -22,7 +22,7 @@
 | Backend | Deactivation falls back to WordPress search | [Refer](Testing-Instructions-for-Release-Flows#deactivation-falls-back-to-wordpress-search) |  |
 | Backend | Deleting the plugin | [Refer](Testing-Instructions-for-Release-Flows#deleting-the-plugin) |  |
 
-[Back to top](#contents)
+[Back to top](#flow-areas)
 
 ## Upgrade
 
@@ -30,7 +30,7 @@
 |---|---|---|---|
 | Backend | Upgrading from 2.x keeps settings and search working | [Refer](Testing-Instructions-for-Release-Flows#upgrading-from-2x-keeps-settings-and-search-working) |  |
 
-[Back to top](#contents)
+[Back to top](#flow-areas)
 
 ## Settings
 
@@ -44,7 +44,7 @@
 | Backend | Hiding the Algolia logo | [Refer](Testing-Instructions-for-Release-Flows#hiding-the-algolia-logo) |  |
 | Backend | Insights records click events | [Refer](Testing-Instructions-for-Release-Flows#insights-records-click-events) |  |
 
-[Back to top](#contents)
+[Back to top](#flow-areas)
 
 ## Indexing
 
@@ -59,7 +59,7 @@
 | Backend | `ALGOLIA_SPLIT_POSTS` keeps long posts as one record | [Refer](Testing-Instructions-for-Release-Flows#algolia_split_posts-keeps-long-posts-as-one-record) |  |
 | Backend | Push settings | [Refer](Testing-Instructions-for-Release-Flows#push-settings) |  |
 
-[Back to top](#contents)
+[Back to top](#flow-areas)
 
 ## Security
 
@@ -68,7 +68,7 @@
 | Backend | Editors can't re-index or push settings | [Refer](Testing-Instructions-for-Release-Flows#editors-cant-re-index-or-push-settings) |  |
 | Backend | Requests without a valid nonce are refused | [Refer](Testing-Instructions-for-Release-Flows#requests-without-a-valid-nonce-are-refused) |  |
 
-[Back to top](#contents)
+[Back to top](#flow-areas)
 
 ## Sync
 
@@ -94,7 +94,7 @@
 | Backend | Deleting an author's only post removes them | [Refer](Testing-Instructions-for-Release-Flows#deleting-an-authors-only-post-removes-them) |  |
 | Backend | Deleting a user removes them | [Refer](Testing-Instructions-for-Release-Flows#deleting-a-user-removes-them) |  |
 
-[Back to top](#contents)
+[Back to top](#flow-areas)
 
 ## Autocomplete
 
@@ -112,7 +112,7 @@
 | Frontend | The Modern template doesn't attach without a container | [Refer](Testing-Instructions-for-Release-Flows#the-modern-template-doesnt-attach-without-a-container) |  |
 | Frontend | The Modern template works with a container | [Refer](Testing-Instructions-for-Release-Flows#the-modern-template-works-with-a-container) |  |
 
-[Back to top](#contents)
+[Back to top](#flow-areas)
 
 ## Search
 
@@ -127,7 +127,7 @@
 | Frontend | Empty searches | [Refer](Testing-Instructions-for-Release-Flows#empty-searches) |  |
 | Frontend | Searches with no results | [Refer](Testing-Instructions-for-Release-Flows#searches-with-no-results) |  |
 
-[Back to top](#contents)
+[Back to top](#flow-areas)
 
 ## WP-CLI
 
@@ -143,7 +143,7 @@
 | Backend | `wp algolia reindex --all` with no enabled indexes | [Refer](Testing-Instructions-for-Release-Flows#wp-algolia-reindex---all-with-no-enabled-indexes) |  |
 | Backend | `wp algolia reindex` with no API keys | [Refer](Testing-Instructions-for-Release-Flows#wp-algolia-reindex-with-no-api-keys) |  |
 
-[Back to top](#contents)
+[Back to top](#flow-areas)
 
 ## Admin
 
@@ -157,7 +157,7 @@
 | Backend | The Premium Support, WooCommerce and SEO screens load | [Refer](Testing-Instructions-for-Release-Flows#the-premium-support-woocommerce-and-seo-screens-load) |  |
 | Backend | The Pro requirements check is accurate | [Refer](Testing-Instructions-for-Release-Flows#the-pro-requirements-check-is-accurate) |  |
 
-[Back to top](#contents)
+[Back to top](#flow-areas)
 
 ## Integrations
 
@@ -173,4 +173,4 @@
 | Backend | W3 Total Cache | [Refer](Testing-Instructions-for-Release-Flows#w3-total-cache) |  |
 | Backend | ClassicPress | [Refer](Testing-Instructions-for-Release-Flows#classicpress) |  |
 
-[Back to top](#contents)
+[Back to top](#flow-areas)
