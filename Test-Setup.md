@@ -18,7 +18,7 @@
 
 ## Release Flows Setup
 
-**Critical Flows setup, plus:**
+**The above Critical Flows setup, plus:**
 
 - WordPress version 6.2.9
 - WordPress on latest release
