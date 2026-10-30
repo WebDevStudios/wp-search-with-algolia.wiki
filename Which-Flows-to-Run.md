@@ -1,5 +1,3 @@
-Which flows to run depends on the kind of release. Set up the site with [Test Setup](Test-Setup) first.
-
 | Release | Run |
 |---|---|
 | **Patch** (e.g. 3.0.1 → 3.0.2) | [Critical Flows](Critical-Flows) |
