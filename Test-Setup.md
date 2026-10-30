@@ -1,6 +1,4 @@
-Set up the test site before running the [Critical Flows](Critical-Flows) or the [Release Flows](Release-Flows).
-
-## Every run (Critical Flows)
+## Every run [Critical Flows](Critical-Flows)
 
 **You'll need:**
 
@@ -18,9 +16,7 @@ Set up the test site before running the [Critical Flows](Critical-Flows) or the 
 1. Go to **Algolia Search → Autocomplete**, turn on **Enable Autocomplete** and the **All posts** and **Posts** cards, and click **Save Changes**.
 2. Go to **Algolia Search → Search Page**, choose a **Use Algolia** option, and save.
 
-## Also for Release Flows
-
-Minor and major releases run the Release Flows after the Critical Flows. Add these to the site above.
+## Also for [Release Flows](Release-Flows)
 
 **You'll need:**
 
