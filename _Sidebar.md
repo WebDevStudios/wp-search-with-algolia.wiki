@@ -33,11 +33,15 @@
 
 ### Debugging
 > [Logs](Logs)  
-[Timeouts](Timeouts)
+[Timeouts](Timeouts)  
 [Proxy](Proxy)
+
+### Contributing
+> [Contribute](Contribute)  
+[Testing Setup](Testing-Setup)  
 
 ### Other
 > [Internationlization](Internationalization)  
 [Additional Resources](Additional-Resources)  
-[Contribute](Contribute)  
 [FAQ](Frequently-Asked-Questions)
+
