@@ -1,4 +1,4 @@
-## Every run [Critical Flows](Critical-Flows)
+## Critical-Flows Setup
 
 **You'll need:**
 
@@ -16,9 +16,9 @@
 1. Go to **Algolia Search → Autocomplete**, turn on **Enable Autocomplete** and the **All posts** and **Posts** cards, and click **Save Changes**.
 2. Go to **Algolia Search → Search Page**, choose a **Use Algolia** option, and save.
 
-## Also for [Release Flows](Release-Flows)
+## Release Flows Setup
 
-**You'll need:**
+**Critical Flows setup, plus:**
 
 - WordPress version 6.2.9
 - WordPress on latest release
