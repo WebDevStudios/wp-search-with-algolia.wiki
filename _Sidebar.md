@@ -41,6 +41,7 @@
 [Test Setup](Test-Setup)  
 [Critical Flows](Critical-Flows)  
 [Testing Instructions for Critical Flows](Testing-Instructions-for-Critical-Flows)  
+[Regression Checks](Regression-Checks)  
 [Release Flows](Release-Flows)  
 [Testing Instructions for Release Flows](Testing-Instructions-for-Release-Flows)
 

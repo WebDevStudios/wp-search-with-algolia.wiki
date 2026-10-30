@@ -1,36 +1,16 @@
 ## Contents
 
-- [Regression checks](#regression-checks)
-- Flow areas:
-  - [Installation](#installation) (5)
-  - [Upgrade](#upgrade) (1)
-  - [Settings](#settings) (7)
-  - [Indexing](#indexing) (8)
-  - [Security](#security) (2)
-  - [Sync](#sync) (19)
-  - [Autocomplete](#autocomplete) (11)
-  - [Search](#search) (8)
-  - [WP-CLI](#wp-cli) (9)
-  - [Admin](#admin) (7)
-  - [Integrations](#integrations) (9)
-
-## Regression checks
-
-Each of these covers a bug that already shipped. Run all 11 for every minor and major release (see [Which Flows to Run](Which-Flows-to-Run)).
-
-- [Upgrading from 2.x keeps settings and search working](Testing-Instructions-for-Release-Flows#upgrading-from-2x-keeps-settings-and-search-working) (Upgrade)
-- [Editors can't re-index or push settings](Testing-Instructions-for-Release-Flows#editors-cant-re-index-or-push-settings) (Security)
-- [Requests without a valid nonce are refused](Testing-Instructions-for-Release-Flows#requests-without-a-valid-nonce-are-refused) (Security)
-- [Editing a tag shared by a post and a page](Testing-Instructions-for-Release-Flows#editing-a-tag-shared-by-a-post-and-a-page) (Sync)
-- [InstantSearch on a block theme](Testing-Instructions-for-Release-Flows#instantsearch-on-a-block-theme) (Search)
-- [wp algolia reindex --all keeps existing records](Testing-Instructions-for-Release-Flows#wp-algolia-reindex---all-keeps-existing-records) (WP-CLI)
-- [Plugin notices only show on Algolia screens](Testing-Instructions-for-Release-Flows#plugin-notices-only-show-on-algolia-screens) (Admin)
-- [Site Health works with no keys](Testing-Instructions-for-Release-Flows#site-health-works-with-no-keys) (Admin)
-- [The Pro requirements check is accurate](Testing-Instructions-for-Release-Flows#the-pro-requirements-check-is-accurate) (Admin)
-- [Editing a variable product](Testing-Instructions-for-Release-Flows#editing-a-variable-product) (Integrations)
-- [ClassicPress](Testing-Instructions-for-Release-Flows#classicpress) (Integrations)
-
-[Back to top](#contents)
+- [Installation](#installation) (5)
+- [Upgrade](#upgrade) (1)
+- [Settings](#settings) (7)
+- [Indexing](#indexing) (8)
+- [Security](#security) (2)
+- [Sync](#sync) (19)
+- [Autocomplete](#autocomplete) (11)
+- [Search](#search) (8)
+- [WP-CLI](#wp-cli) (9)
+- [Admin](#admin) (7)
+- [Integrations](#integrations) (9)
 
 ## Installation
 
