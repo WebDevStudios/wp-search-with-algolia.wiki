@@ -36,12 +36,16 @@
 [Timeouts](Timeouts)  
 [Proxy](Proxy)
 
-### Contributing
-> [Contribute](Contribute)  
-[Testing Setup](Testing-Setup)  
+### Testing
+> [Test Setup](Test-Setup)  
+[Critical Flows](Critical-Flows)  
+[Testing Instructions for Critical Flows](Testing-Instructions-for-Critical-Flows)  
+[Release Flows](Release-Flows)  
+[Testing Instructions for Release Flows](Testing-Instructions-for-Release-Flows)
 
 ### Other
 > [Internationlization](Internationalization)  
 [Additional Resources](Additional-Resources)  
+[Contribute](Contribute)  
 [FAQ](Frequently-Asked-Questions)
 
