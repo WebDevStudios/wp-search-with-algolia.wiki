@@ -1,6 +1,5 @@
 ## Contents
 
-- [Which flows to run](#which-flows-to-run)
 - [Regression checks](#regression-checks)
 - Flow areas:
   - [Installation](#installation) (5)
@@ -14,20 +13,6 @@
   - [WP-CLI](#wp-cli) (9)
   - [Admin](#admin) (7)
   - [Integrations](#integrations) (9)
-
-## Which flows to run
-
-| Release | Run |
-|---|---|
-| **Patch** (e.g. 3.0.1 → 3.0.2) | [Critical Flows](Critical-Flows) only |
-| **Minor** (e.g. 3.1.0) | [Critical Flows](Critical-Flows), then every [regression check](#regression-checks), then every flow in the areas the release changed |
-| **Major** (e.g. 4.0.0), or a new WordPress major | [Critical Flows](Critical-Flows), then every flow on this page |
-
-**Picking the changed areas:** read the release's changelog and pull requests, and run every flow in each area they touch (see [Contents](#contents)). If you're not sure whether an area changed, include it.
-
-For a minor or major release, also run the Pro wiki's [Free Plugin with Pro Active](https://github.com/WebDevStudios/wp-search-with-algolia-pro/wiki/Release-Flows) flows.
-
-Copy the tables you're running into the release's QA ticket and fill in **Status**.
 
 ### Regression checks
 
