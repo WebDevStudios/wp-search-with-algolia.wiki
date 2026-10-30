@@ -14,9 +14,9 @@
   - [Admin](#admin) (7)
   - [Integrations](#integrations) (9)
 
-### Regression checks
+## Regression checks
 
-Each of these covers a bug that already shipped. Run all 11 for every minor and major release.
+Each of these covers a bug that already shipped. Run all 11 for every minor and major release (see [Which Flows to Run](Which-Flows-to-Run)).
 
 - [Upgrading from 2.x keeps settings and search working](Testing-Instructions-for-Release-Flows#upgrading-from-2x-keeps-settings-and-search-working) (Upgrade)
 - [Editors can't re-index or push settings](Testing-Instructions-for-Release-Flows#editors-cant-re-index-or-push-settings) (Security)

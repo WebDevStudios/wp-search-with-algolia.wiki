@@ -37,7 +37,8 @@
 [Proxy](Proxy)
 
 ### Testing
-> [Test Setup](Test-Setup)  
+> [Which Flows to Run](Which-Flows-to-Run)  
+[Test Setup](Test-Setup)  
 [Critical Flows](Critical-Flows)  
 [Testing Instructions for Critical Flows](Testing-Instructions-for-Critical-Flows)  
 [Release Flows](Release-Flows)  
