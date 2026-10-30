@@ -1,5 +1,3 @@
-Each of these covers a bug that already shipped. Run them all for every minor and major release, after the [Critical Flows](Critical-Flows) (see [Which Flows to Run](Which-Flows-to-Run)).
-
 | User Type | Flow Area | Flow Name | Testing Instruction | Status |
 |---|---|---|---|---|
 | Backend | Upgrade | Upgrading from 2.x keeps settings and search working | [Refer](Testing-Instructions-for-Release-Flows#upgrading-from-2x-keeps-settings-and-search-working) |  |
