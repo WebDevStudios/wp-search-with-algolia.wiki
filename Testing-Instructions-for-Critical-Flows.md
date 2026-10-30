@@ -1,6 +1,7 @@
 **Before you start:** set up the test site using the [Test Setup](Test-Setup) page.
 
-Flows must be run in order.
+Flows must be run in order. 
+
 **Front-end search**, **Autocomplete**, and **Trash the post** all use the post from **Publish a post**.
 
 ## Save credentials
