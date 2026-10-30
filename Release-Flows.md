@@ -1,4 +1,4 @@
-## Release Areas
+## Flow Areas
 
 - [Installation](#installation) (5)
 - [Upgrade](#upgrade) (1)
